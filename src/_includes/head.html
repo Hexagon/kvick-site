@@ -1,1 +1,9 @@
 <link rel="stylesheet" href="/assets/kvick.css">
+<link rel="apple-touch-icon" href="/assets/kvick-180.png">
+<meta name="theme-color" content="#0f766e">
+{% if url == "/" %}<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Kvick","operatingSystem":"Android",
+"applicationCategory":"UtilitiesApplication","description":{{ site.description | tojson }},"url":"{{ site.url }}/",
+"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+"author":{"@type":"Person","name":"Hexagon","url":"https://github.com/Hexagon"},"codeRepository":"https://github.com/Hexagon/kvick"}
+</script>{% endif %}

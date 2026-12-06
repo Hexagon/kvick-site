@@ -9,9 +9,10 @@ repot ensamt. Adressen är **kvick.56k.guru**.
 - [x] `ombryt.toml`, `src/_data.yaml`, `head.html`, `footer.html`, `assets/kvick.css`, favicon, 404, robots.txt
 - [x] Sidor: Overview, How it works, Rules, Roadmap
 - [x] `.github/workflows/pages.yml`, samma som i croner-site
-- [ ] GitHub: Settings → Pages → Source "GitHub Actions", custom domain `kvick.56k.guru`, Enforce HTTPS
-- [ ] DNS: `kvick CNAME hexagon.github.io`
-- [ ] Delningsbild (`[metas] image`, 1200×630) och `apple-touch-icon`, som i croner-site
+- [x] GitHub Pages och DNS (kvick.56k.guru är live)
+- [x] Delningsbild (`[metas] image`, 1200×630) och `apple-touch-icon`
+- [x] SEO: `description` per sida, `home_title`, JSON-LD, FAQ på startsidan
+- [x] Sidor: Get Kvick, Setup, On-device AI, Privacy
 
 ## Steg 2 – när Android-appen finns (Fas 2 i kvick/ROADMAP.md)
 
@@ -29,8 +30,21 @@ repot ensamt. Adressen är **kvick.56k.guru**.
   kvick-release, med redigerbar `rules.toml`, ett inmatningsfält och träfflista. Samma motor som appen.
 - QR-kod "Skicka till telefonen" med `kvick://import?rules=…`
 
+## SEO och att dra användare
+
+- Sökord sajten ska ranka på: "command launcher Android", "Alfred for Android", "Raycast for Android", "open GitHub
+  repo Android shortcut", "Android assistant alternative", "F-Droid launcher".
+- En sida per regelpaket när galleriet finns ("Kvick for GitHub", "Kvick for npm"), som kan hittas i sök.
+- En jämförelsesida (Kvick vs Gemini/Assistant, Kvaesitso, Tasker), saklig, i stil med croner-sites *comparison*.
+- En kort demo-film (20 s, `gh croner py` med en gest) på startsidan och i Play-listningen.
+- Lansering: Show HN, r/androidapps, r/fossdroid, Mastodon. Skicka in till IzzyOnDroid och F-Droid, och be om
+  omnämnande i XDA och Android Police.
+- Search Console: verifiera domänen och skicka in `sitemap.xml`.
+
 ## Sånt som kan föreslås uppströms i ombryt
 
+- `home_title` (en egen `<title>` för startsidan) i docs-temat, så att `base.html`-kopian kan tas bort
+- JSON-LD (står redan i ombryts ROADMAP för 0.3.0)
 - En startsidelayout (hero) i docs-temat
 - Notis-/varningsstil för `> [!NOTE]` i temat. Både croner-site och kvick-site har egen CSS för det.
 - `llms.txt` (redan i ombryts ROADMAP för 0.3.0)

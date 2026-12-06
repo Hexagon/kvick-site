@@ -4,7 +4,7 @@
 [site]
 url = "https://kvick.56k.guru"
 title = "Kvick"
-description = "Launch anything on Android with a gesture and a few keystrokes. Local, and it learns from you."
+description = "Kvick is a free, open source command launcher for Android: swipe, type gh croner, and GitHub opens. Rules you own, ranking that learns, on-device AI. No account, no tracking."
 language = "en"
 author = { name = "Hexagon", url = "https://github.com/Hexagon" }
 
@@ -13,3 +13,6 @@ src = "src"
 out = "_site"
 theme = "docs"
 strict_links = true
+
+[metas]
+image = "/assets/kvick-share.png"

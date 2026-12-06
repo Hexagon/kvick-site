@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="{{ lang or site.language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {# kvick-site: the only change from ombryt's docs theme (v0.1.2): home_title for the front page. #}
+  <title>{% if url == "/" and home_title %}{{ home_title }}{% elif url != "/" and title %}{{ title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <link rel="canonical" href="{{ url | url(true) }}">
+  <link rel="icon" href="{{ favicon or '/favicon.svg' }}">
+  <link rel="stylesheet" href="/theme/docs.css" inline>
+  <link rel="stylesheet" href="/css/highlight.css">
+  <script src="/theme/search.js" defer></script>
+  {% include "head.html" ignore missing %}
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/">{{ site.title }}</a>
+    <input id="search" type="search" placeholder="Search (press /)" aria-label="Search" autocomplete="off">
+    <nav>{% for link in top_links %}<a href="{{ link.url }}">{{ link.title }}</a>{% endfor %}</nav>
+  </header>
+  <div id="results" hidden></div>
+  {{ content }}
+  <footer>{% include "footer.html" ignore missing %}{% if not footer_hide_generator %}<span>Built with <a href="https://ombryt.56k.guru">ombryt</a>.</span>{% endif %}</footer>
+</body>
+</html>

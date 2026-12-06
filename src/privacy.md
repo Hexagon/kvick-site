@@ -1,0 +1,28 @@
+---
+title: "Privacy"
+description: "Kvick's privacy policy: no account, no analytics, no ads. What you type and what Kvick learns stays on your phone."
+nav_order: 6
+---
+
+# Privacy
+
+Kvick has no account, no analytics and no ads, and collects no personal data.
+
+**On your phone only.** What you type, what you choose, your history and your rules are stored in Kvick's private
+storage on the phone. They are included in your phone's own backup (Android backup), like other app data, unless you
+turn that off.
+
+**Network.** Kvick connects to the internet in one case: if you list GitHub owners in its settings, it fetches their
+public repositories from `api.github.com` once a day, sending only the owner names. Links you open from Kvick are
+opened by your browser or the app for the link, under their own privacy policies.
+
+**On-device AI.** The model runs on the phone ([On-device AI](/on-device-ai/)). In the Google Play and GitHub builds it
+is provided by Google's ML Kit, which may send Google anonymous metrics about the use of its own features, not your
+commands; see [ML Kit's terms](https://developers.google.com/ml-kit/terms). The F-Droid build contains no Google
+code.
+
+**This website** has no cookies, analytics or tracking.
+
+**Delete.** *Clear history* in Kvick's settings deletes what it has learned; uninstalling Kvick deletes everything.
+
+Questions: [open an issue](https://github.com/Hexagon/kvick/issues). Last changed 2026-12-06.

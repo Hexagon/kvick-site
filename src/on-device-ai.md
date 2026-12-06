@@ -1,0 +1,52 @@
+---
+title: "On-device AI"
+description: "How Kvick uses an on-device language model: only to pick among close results and to suggest rules that are tested before you add them. Never while you type, never in the cloud."
+nav_order: 5
+---
+
+# On-device AI
+
+Kvick works fully without a language model. On phones that have one on the device (Gemini Nano), Kvick uses it in
+exactly two places, and the rules always decide what can happen.
+
+## 1. Picking among close results
+
+When you press enter and the two best results are too close to call, Kvick asks the model which one you most likely
+meant. The model sees your command and the numbered results, and may only answer with a number: it can change which
+of Kvick's own results runs, never add a result of its own. If it does not answer clearly within three seconds, the
+best result runs, as without a model.
+
+It is not asked when the best result is an exact alias, or when you chose that result for the same command before.
+And because Kvick learns from what you choose, the same command is rarely uncertain twice.
+
+## 2. Suggesting a new rule
+
+When nothing matches what you typed, Kvick offers *Make a rule for "…"*. The model writes a rule, and Kvick checks
+it before you see the button to add it:
+
+- it is one valid rule, and nothing else;
+- its trigger is the first word of your command, and is neither a [default trigger](/rules/#default-triggers) nor
+  one you already use;
+- it only opens `https://` or map links;
+- every example in it gives exactly the result it claims, when Kvick runs it;
+- your command gives the rule's result.
+
+You see the rule and where your command will lead. Nothing is saved until you tap *Add to my rules*; the rule is
+then added to the end of your `rules.toml`, where you can change or delete it.
+
+## Never while you type
+
+The list of results as you type comes from your rules, aliases and history alone, in a few milliseconds. The model
+only runs after enter, or when you ask for a rule.
+
+## Where it runs
+
+| Build | Model |
+| ----- | ----- |
+| Google Play and GitHub | Gemini Nano through Google's ML Kit, on phones that have it (for example Pixel 9 and later, recent Galaxy phones). It runs on the phone; your commands are not sent anywhere. ML Kit may send Google anonymous metrics about its own use. |
+| F-Droid and IzzyOnDroid | No model yet; a small open model you download yourself is planned. |
+
+Turn it off in Kvick's settings: *Use the on-device model*.
+
+The full description, with the code it refers to, is in
+[docs/local-inference.md](https://github.com/Hexagon/kvick/blob/main/docs/local-inference.md).

@@ -1,47 +1,49 @@
 ---
 title: "How it works"
-nav_order: 1
+description: "How Kvick turns a few keystrokes into the right result: entry points, rules, ranking that learns, the GitHub index."
+nav_order: 3
 ---
 
 # How it works
 
-> [!NOTE]
-> This describes the plan. Details will change as the app is built.
-
-## Opening Kvick
-
-Every entry point opens the same input box, with the keyboard already up.
-
-| Entry point | Taps | |
-| ----------- | ---- | - |
-| Digital assistant | 1 gesture | Swipe from a bottom corner, or long-press home or power. Set Kvick as the default assistant app. |
-| Quick Settings tile | 2 | Pull down, tap. Works on every phone. |
-| Back tap (Quick Tap) | 1 | On phones that have it: double-tap the back of the phone. |
-| Home screen widget | 1 | A search bar. |
-| Selected text | 2 | Select text in any app, choose *Kvick*, and run it as a command. |
-| Share | 2 | Share a link to Kvick to save it under a short name. |
-
 ## From keystrokes to a result
 
-Kvick tries each step in order and stops at the first confident match. The first three run on every keystroke and
-take a few milliseconds.
+As you type, Kvick looks in four places and ranks what it finds, in a few milliseconds:
 
-1. **Alias**: one word to one target, such as `cr` → `github.com/hexagon/croner`.
-2. **Template rule**: `gh croner py` matches the `gh` rule and becomes `hexagon/croner-py`.
-3. **Ranking**: fuzzy matching, ordered by how often and how recently you chose each result.
-4. **Meaning**: small on-device embeddings match what you typed against your history and rule descriptions.
-5. **Language model** (optional, after enter): free text such as *"remind me about the croner release on Friday"*
-   becomes a structured action. The model can only answer with a fixed set of actions.
-6. **Fallback**: a web search, or *"make a rule from this?"*
+1. **Aliases**: one word to one link, such as `cr` → `github.com/hexagon/croner`.
+2. **Rules**: the first word picks the rule (`gh`), the rest fills it in: `gh croner py` → `hexagon/croner-py`. The
+   more specific rule wins, so `gh croner #42` is the issue, not a repository called `croner-#42`.
+3. **History**: what you ran before, found again from what you typed then, word by word: after `gh hexagon croner`,
+   `gh h c` finds it.
+4. **The web**: a web search is always the last result.
+
+Enter runs the first result. The list is ordered with the best result nearest the input, where your thumb is.
+
+## It learns
+
+Every time you run something, Kvick remembers what you typed and what you chose. Results you chose often and
+recently rank higher (frecency), and what you typed before for a result finds it again even when shortened. If you
+pick the third result for `gh cro` a few times, it becomes the first.
+
+When two results are still too close to call, an [on-device model](/on-device-ai/) can pick one, on phones that have
+it.
 
 ## Finding the right repository
 
-For `gh`, Kvick keeps a small index of the repositories of the owners you choose (for example `hexagon`), refreshed
-once a day from the GitHub API. `gh croner py` is matched against that index first, then tried as
-`hexagon/croner-py`, and only then searched on GitHub.
+For `gh`, Kvick keeps an index of the public repositories of the GitHub owners you choose, refreshed once a day.
+Each word you type is matched as the start of a part of the name (`cr p` → `croner-py`), or of the owner and the name
+(`h c` → `hexagon/croner`). Without an index, `gh croner` becomes *your-name*/croner, and `owner/name` typed in full is
+taken as it is.
 
-## Local by default
+## Opening it
 
-Nothing you type leaves the phone, except the calls a rule exists to make (such as fetching the repository index
-from GitHub). Language models run on the device: Gemini Nano where the phone has it, otherwise a small open model that
-you choose to download.
+Every entry point opens the same box with the keyboard up, over whatever is on screen, and it closes when it is done.
+See [Setup](/setup/).
+
+| Entry point | |
+| ----------- | - |
+| Digital assistant | Swipe from a bottom corner, or long-press home or power |
+| Quick Settings tile | Pull down, tap |
+| Selected text | Select, choose *Kvick*, the text becomes the command |
+| Share | Share text or a link to Kvick |
+| The app icon | As any app |

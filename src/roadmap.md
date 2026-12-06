@@ -1,19 +1,17 @@
 ---
 title: "Roadmap"
-nav_order: 3
+description: "What is done and what is next for Kvick: Android first, then Windows, Linux and a browser extension."
+nav_order: 7
 ---
 
 # Roadmap
 
-The Android app comes first. Windows, Linux and a Chrome/Edge extension come later, from the same rule engine and
-the same `rules.toml`. The full list is in
-[kvick/ROADMAP.md](https://github.com/Hexagon/kvick/blob/main/ROADMAP.md).
+Android comes first. Windows, Linux and a Chrome/Edge extension come later, from the same engine and the same
+`rules.toml`. The full list is in [kvick/ROADMAP.md](https://github.com/Hexagon/kvick/blob/main/ROADMAP.md).
 
-| Phase | Goal |
-| ----- | ---- |
-| 0. Foundation | The rule engine: parser, aliases, template rules, tests |
-| 1. Daily use | Input box, assistant gesture and Quick Settings tile, `gh` with the repository index, ranking |
-| 2. Breadth | Timers, calls, maps, calculator, widget, rule packs; first releases on GitHub, Obtainium and IzzyOnDroid |
-| 3. Local intelligence | On-device embeddings and language model, rule suggestions |
-| 4. Release | Google Play and F-Droid |
-| Later | Desktop (Windows, Linux) and a browser extension (`k gh croner` in the address bar) |
+| | |
+| - | - |
+| **Done** | The rule engine and its tests; the Android app: assistant gesture, Quick Settings tile, selected text and share, the GitHub index, ranking that learns, on-device AI for close calls and suggested rules |
+| **Now** | Testing on phones; the first release on GitHub, then IzzyOnDroid |
+| **Next** | Google Play (after a closed test) and F-Droid; alarms, calls and messages; an open model for the F-Droid build |
+| **Later** | Windows and Linux (a global shortcut, Ctrl+Alt+K), a browser extension (`k gh croner` in the address bar) |

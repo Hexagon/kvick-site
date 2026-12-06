@@ -18,9 +18,13 @@ Alla sidor är committade i `src/`, och bygget läser ingenting från andra repo
 
 | Sida | Följer |
 |---|---|
-| `src/index.md` | `kvick/README.md`, `kvick/docs/plan/01-evaluation.md` |
-| `src/how-it-works.md` | `kvick/docs/plan/02-android-integration.md`, `03-architecture.md` |
-| `src/rules/index.md` | `kvick/docs/plan/04-rules.md`, och listan av paket i `kvick-rules/packs/` |
+| `src/index.md` | `kvick/README.md`, appens funktioner (`android/`), standardtriggers |
+| `src/download.md` | `kvick/docs/plan/07-publishing.md` (kanaler och status) |
+| `src/setup.md` | `kvick/android/app/src/main/res/values/strings.xml` (texterna i inställningarna), manifestet |
+| `src/how-it-works.md` | `kvick/core` (`Kvick.kt`, `Usage.kt`, `Resolver.kt`) |
+| `src/rules/index.md` | `kvick/docs/plan/04-rules.md`, `kvick-rules/triggers.toml` och `packs/` |
+| `src/on-device-ai.md` | `kvick/docs/local-inference.md` (engelsk version av samma sak) |
+| `src/privacy.md` | Vad appen faktiskt gör med nätverk och data. Ändras appen, ändra här och datumet. |
 | `src/roadmap.md` | `kvick/ROADMAP.md` (en sammanfattning, länka till originalet för detaljer) |
 | `src/_data.yaml` | `top_links` och `nav_links` |
 
@@ -35,6 +39,12 @@ Sajten är på engelska. Planen i kvick är på svenska.
 - Egen CSS och JS läggs i `src/assets/kvick.css` (och `kvick.js` om det behövs) och laddas från
   `src/_includes/head.html`. Övriga ändringar av temat gör du genom att lägga en fil med samma namn i
   projektet, som i croner-site.
+- **SEO:** varje sida har `title` och en `description` (120–160 tecken, med det någon skulle söka på). Startsidan
+  har `home_title`. Delningsbilden är `src/assets/kvick-share.png`, och JSON-LD (SoftwareApplication) finns i
+  `head.html`. Skriv sakligt och konkret, utan överdrifter.
+- `src/_includes/base.html` är en kopia av ombryts docs-tema (v0.1.2) med en enda ändring, `home_title` i `<title>`.
+  När ombryt uppdateras: kopiera temats fil på nytt och gör om ändringen, eller ta bort filen om ombryt får stöd
+  för det.
 - Saknas något i ombryt, föreslå det uppströms i Hexagon/ombryt i stället för att bygga runt det här.
 - Ingen spårning eller analys från tredje part utan att fråga först.
 - Planer för sajten finns i [docs/PLAN.md](docs/PLAN.md). Uppdatera den när en punkt är klar eller ändras.
