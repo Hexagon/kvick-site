@@ -1,13 +1,25 @@
 ---
-title: "On-device AI"
-description: "How Kvick uses an on-device language model: only to pick among close results and to suggest rules that are tested before you add them. Never while you type, never in the cloud."
+title: "Edge AI"
+nav_title: "Edge AI"
+description: "Kvick's edge AI: Gemini Nano runs on your phone to pick among close results, turn plain words into shortcuts and write rules. No cloud, no account, nothing sent"
 nav_order: 5
 ---
 
-# On-device AI
+# Edge AI
 
-Kvick works fully without a language model. On phones that have one on the device (Gemini Nano), Kvick uses it in
-exactly two places, and the rules always decide what can happen.
+Kvick's AI runs **on your phone**, not in a data center: Gemini Nano, through Android's AICore. Your words never leave
+the device, it works offline and in flight mode, it answers in a moment, and there is no account and no usage limit.
+
+| | Edge AI in Kvick | A cloud assistant |
+| - | ---------------- | ----------------- |
+| Where it runs | On the phone | On someone else's servers |
+| What is sent | Nothing | Everything you type |
+| Offline | Works | Does not |
+| Account, quota | None | Usually both |
+| What it may do | Pick among Kvick's own results, or propose a shortcut or rule that Kvick checks and you confirm | Whatever it answers |
+
+Kvick works fully without the model, and the rules always decide what can happen. On phones that have it (Pixel 9
+and later, Galaxy S25 and S26, and others), Kvick uses it in exactly two places.
 
 ## 1. Picking among close results
 

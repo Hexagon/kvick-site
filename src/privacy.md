@@ -20,7 +20,7 @@ on-device model, the app names may be part of the model's prompt, on the phone.
 public repositories from `api.github.com` once a day, sending only the owner names. Links you open from Kvick are
 opened by your browser or the app for the link, under their own privacy policies.
 
-**On-device AI.** The model runs on the phone ([On-device AI](/on-device-ai/)). In the Google Play and GitHub builds it
+**Edge AI.** The model runs on the phone ([Edge AI](/on-device-ai/)). In the Google Play and GitHub builds it
 is provided by Google's ML Kit, which may send Google anonymous metrics about the use of its own features, not your
 commands; see [ML Kit's terms](https://developers.google.com/ml-kit/terms). The F-Droid build contains no Google
 code.

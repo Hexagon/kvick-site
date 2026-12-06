@@ -66,7 +66,7 @@ Open them from the ⚙ next to the input box, or from Kvick's icon the first tim
 | **Opening Kvick** | Pick one way in (see above): a button to the assistant settings, *Add the search bar to the home screen*, *Add the Quick Settings tile*, and *Try it*. |
 | **Rule packs** | Every pack of default commands, with a page each: its settings, its commands, and a switch to turn it off. GitHub's user name and index are under *github*, the Wikipedia language under *everyday*. |
 | **Your rules** | Your own `rules.toml`: aliases, rules, and defaults such as `wikipedia_lang = "sv"`. *Save* checks it first and shows any error. *Syntax* opens [Rules](/rules/); the default triggers are listed below the editor. |
-| **On-device model** | Whether the phone has Gemini Nano, *Download the model* when it can, and *Use the on-device model* to turn it off. See [On-device AI](/on-device-ai/). |
+| **On-device model** | Whether the phone has Gemini Nano, *Download the model* when it can, and *Use the on-device model* to turn it off. See [Edge AI](/on-device-ai/). |
 | **Privacy** | *Clear history* forgets what Kvick has learned (your rules stay). |
 
 Things you can also do from the input box, without opening the settings:

@@ -14,7 +14,7 @@ blockquote > :last-child { margin-bottom: 0; }
 
 /* A command typed into Kvick and where it goes. */
 .demo { font-family: var(--mono); background: var(--code-bg); border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem 1.1rem; margin: 1.2rem 0; }
-.demo div { display: grid; grid-template-columns: 20ch 1fr; gap: 1rem; padding: 0.15rem 0; }
+.demo div { display: grid; grid-template-columns: 25ch 1fr; gap: 1rem; padding: 0.15rem 0; }
 .demo kbd { font: inherit; color: var(--fg); }
 .demo kbd::before { content: "> "; color: var(--accent); }
 .demo span { color: var(--muted); overflow-wrap: anywhere; }

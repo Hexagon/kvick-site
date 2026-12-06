@@ -2,16 +2,17 @@
 title: "Kvick"
 nav_title: "Overview"
 home_title: "Kvick – the command launcher for Android: a gesture and a few keystrokes"
-description: "Kvick is a free, open source command launcher for Android. Swipe from the corner, type gh croner, and the repository opens. Rules you own, ranking that learns, on-device AI, and no tracking in the app."
+description: "Kvick is a free, open source command launcher for Android with edge AI: Gemini Nano on your phone, nothing sent to the cloud. Rules you own, ranking that learns"
 nav_order: 0
 ---
 
 # Kvick
 
 <p class="lead">A gesture, a few keystrokes, and the right thing happens. Kvick is a free, open source command
-launcher for Android, like Alfred or Raycast for your phone, without replacing your home screen.</p>
+launcher for Android, like Alfred or Raycast for your phone, with <strong>edge AI</strong> that runs on the phone
+itself.</p>
 
-<p class="links"><a href="/download/">Get Kvick</a> <a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
+<p class="links"><a href="/download/">Get Kvick</a> <a href="/on-device-ai/">Edge AI</a> <a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
 
 > [!NOTE]
 > Kvick is in beta. [Get Kvick](/download/): the APK is on GitHub, free.
@@ -34,6 +35,20 @@ Turning on the hotspot the usual way: pull down, find the tile, long-press, wait
 issue: open the browser, tap the address bar, type, scroll. With Kvick each is one gesture and a few characters, and
 it learns your shorthand, so next time it is even fewer.
 
+## Edge AI, not cloud AI
+
+Kvick's AI is Gemini Nano, running **on your phone** through Android's AICore. Nothing you type is sent anywhere, it
+works offline, and there is no account or quota.
+
+<div class="demo">
+<div><kbd>make j open my ssh app</kbd><span>add JuiceSSH as j, for you to confirm</span></div>
+<div><kbd>so compose state</kbd><span>a new rule, tested before you add it</span></div>
+<div><kbd>gh croner</kbd><span>croner or croner-py? the model picks</span></div>
+</div>
+
+It only ever chooses among Kvick's own results or proposes a shortcut or rule that Kvick checks and you confirm. It
+never runs while you type, so typing stays instant. [Edge AI](/on-device-ai/)
+
 ## Why Kvick
 
 - **One gesture away.** Make Kvick your phone's digital assistant, and a swipe from a bottom corner opens it with
@@ -43,9 +58,9 @@ it learns your shorthand, so next time it is even fewer.
   before: after `gh hexagon croner` once, `gh h c` is enough.
 - **Rules you own.** Every command is a rule in a plain `rules.toml` you can read, edit and keep in git. Add your
   own triggers; on your phone, yours win. [Rules](/rules/)
-- **On-device AI, only when it helps.** When two results are too close to call, an on-device model picks one; when
-  nothing matches, it can write a new rule, which Kvick tests and shows you before adding. It never sends anything
-  anywhere. [On-device AI](/on-device-ai/)
+- **Edge AI, only when it helps.** When two results are too close to call, the model on your phone picks one; when
+  nothing matches, it turns plain words into a shortcut or writes a rule, which Kvick tests and shows you before
+  adding. It never sends anything anywhere. [Edge AI](/on-device-ai/)
 - **Private by design.** No account, no analytics, no ads. Everything Kvick learns stays on the phone.
   [Privacy](/privacy/)
 - **Free and open source** (GPL-3.0), with a build for F-Droid that contains no Google code.
@@ -79,8 +94,8 @@ when it has done its job. Keep the home screen you have.
 **Does it need the internet?** No. Only the optional GitHub repository index is fetched from GitHub, for the owners
 you list.
 
-**Which phones?** Android 10 and later. The on-device model needs a phone with Gemini Nano (for example Pixel 9 and
-later, recent Galaxy phones); everything else works on all phones.
+**Which phones?** Android 10 and later. The edge AI needs a phone with Gemini Nano (for example Pixel 9 and later,
+Galaxy S25 and S26); everything else works on all phones.
 
 **Is there a desktop version?** Windows, Linux and a browser extension are planned, sharing the same rules. Android
 comes first. [Roadmap](/roadmap/)
