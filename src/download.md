@@ -7,7 +7,7 @@ nav_order: 1
 # Get Kvick
 
 > [!NOTE]
-> Kvick is in **beta** (0.1.0-beta.1). Right now you install it from GitHub. Play, IzzyOnDroid and F-Droid come later.
+> Kvick is in **beta**. Right now you install it from GitHub. Play, IzzyOnDroid and F-Droid come later.
 
 ## Install the APK from GitHub
 
