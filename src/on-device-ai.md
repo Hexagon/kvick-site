@@ -41,8 +41,10 @@ answer with one line, `add JuiceSSH as j`, or `no`. That line is put in the inpu
 if you had typed it ([shortcuts](/rules/#shortcuts-from-the-input-box)); you press enter to add it. The model can
 only rephrase your command, not add anything itself.
 
-**A rule.** Otherwise the model writes a rule, and Kvick checks
-it before you see the button to add it:
+**A rule.** Otherwise the model is asked for one thing only: the link that opens what you asked for, with `{q}` where
+the rest of your command goes, such as `https://crates.io/crates/{q}` for `crates croner`. Kvick writes the rule from
+it, with your first word as the trigger and your command as the example, and checks it before you see the button to
+add it:
 
 - it is one valid rule, and nothing else;
 - its trigger is the first word of your command, and is neither a [default trigger](/rules/#default-triggers) nor
@@ -51,8 +53,10 @@ it before you see the button to add it:
 - every example in it gives exactly the result it claims, when Kvick runs it;
 - your command gives the rule's result.
 
-You see the rule and where your command will lead. Nothing is saved until you tap *Add to my rules*; the rule is
-then added to the end of your `rules.toml`, where you can change or delete it.
+You see the rule and where your command will lead, and you can select and copy it. Nothing is saved until you tap
+*Add to my rules*; the rule is then added to the end of your `rules.toml`, where you can change or delete it. *Edit*
+opens your rules with the suggestion at the end instead, also one that failed a check, and saves only when you tap
+*Save*.
 
 ## Never while you type
 
