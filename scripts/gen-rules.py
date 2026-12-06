@@ -67,9 +67,18 @@ for p in packs:
     for rule in p.get("rule", []):
         for ex in rule.get("examples", []):
             lines.append(f"| `{cell(ex['input'])}` | {cell(rule.get('description', ''))} | {cell(target(ex))} |")
-    defaults = p.get("defaults", {})
-    if defaults:
-        lines += ["", "Settings you can change in your own `rules.toml`: " + ", ".join(f"`{k} = \"{v}\"`" for k, v in defaults.items()) + "."]
+    settings = p.get("setting", [])
+    if settings:
+        lines += ["", f"Settings, in Kvick's settings under *Rule packs → {name}*:", "", "| Setting | | Default |", "| ------- | - | ------- |"]
+        for st in settings:
+            note = cell(st.get("description", ""))
+            if st.get("required"):
+                note = "**Needed.** " + note
+            if st.get("type") == "list":
+                note += " Comma separated."
+            if st.get("type") == "choice":
+                note += " One of: " + ", ".join(f"`{o}`" for o in st.get("options", [])) + "."
+            lines.append(f"| {cell(st['title'])} (`{st['key']}`) | {note} | {('`' + st['default'] + '`') if st.get('default') else '–'} |")
 
 lines += [
     "",

@@ -81,7 +81,11 @@ Timers, alarms, maps and lookups.
 | `w typesetting` | Search Wikipedia (short for wp) | en.wikipedia.org/w/index.php?search=typesetting |
 | `w` | Wikipedia | en.wikipedia.org/ |
 
-Settings you can change in your own `rules.toml`: `wikipedia_lang = "en"`.
+Settings, in Kvick's settings under *Rule packs → everyday*:
+
+| Setting | | Default |
+| ------- | - | ------- |
+| Wikipedia language (`wikipedia_lang`) | The language edition w and wp search: en, sv, de … | `en` |
 
 ## github
 
@@ -105,6 +109,13 @@ Repositories, issues, pull requests and CI on GitHub.
 | `gh stars` | Your starred repositories | github.com/stars |
 | `gh new` | Create a repository | github.com/new |
 | `gh` | GitHub | github.com/ |
+
+Settings, in Kvick's settings under *Rule packs → github*:
+
+| Setting | | Default |
+| ------- | - | ------- |
+| Your GitHub user or organization (`github_owner`) | **Needed.** gh croner opens <this>/croner. | – |
+| Owners to index (`github_index`) | Their public repositories are fetched from the GitHub API once a day, so gh cr p finds croner-py. Only these names are sent. Comma separated. | – |
 
 ## media
 

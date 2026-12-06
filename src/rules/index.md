@@ -47,6 +47,25 @@ are encoded for URLs. `{github_owner}` and other settings can be used as well.
 `args = "q..."` is short for `pattern = "{q...}"`. A rule with `resolve = "github_repo"` looks its words up in the
 repository index (see [How it works](/how-it-works/#finding-the-right-repository)).
 
+## Pack settings
+
+A pack declares what you can set for it, and Kvick shows it on the pack's own page under *Settings → Rule packs*,
+like preferences in Raycast extensions or the configuration of Alfred workflows:
+
+```toml
+[[setting]]
+key = "github_owner"      # used in open as {github_owner}
+title = "Your GitHub user or organization"
+description = "gh croner opens <this>/croner."
+type = "text"             # text, list (comma separated) or choice (with options = [...])
+default = ""              # used until you set a value
+placeholder = "hexagon"
+required = true           # until set, typing gh offers "Set up gh", which opens this setting
+```
+
+Values are layered: the pack's default, then what you set in the app, then `[defaults]` in your own `rules.toml`.
+You can also turn a whole pack off on your phone.
+
 ## Actions and subcommands
 
 Besides `open`, a rule can have an `action`: `timer` (`t 10m`), `alarm` (`a 6:45 gym`, in the phone's clock app) or

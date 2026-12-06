@@ -64,19 +64,20 @@ Open them from the ⚙ next to the input box, or from Kvick's icon the first tim
 | Section | What you do there |
 | ------- | ----------------- |
 | **Opening Kvick** | Pick one way in (see above): a button to the assistant settings, *Add the search bar to the home screen*, *Add the Quick Settings tile*, and *Try it*. |
-| **GitHub** | Your user name (so `gh croner` is *your-name/croner*) and the owners to index (so `gh cr p` finds `croner-py`). *Save and refresh index* fetches the list now. |
+| **Rule packs** | Every pack of default commands, with a page each: its settings, its commands, and a switch to turn it off. GitHub's user name and index are under *github*, the Wikipedia language under *everyday*. |
 | **Your rules** | Your own `rules.toml`: aliases, rules, and defaults such as `wikipedia_lang = "sv"`. *Save* checks it first and shows any error. *Syntax* opens [Rules](/rules/); the default triggers are listed below the editor. |
 | **On-device model** | Whether the phone has Gemini Nano, *Download the model* when it can, and *Use the on-device model* to turn it off. See [On-device AI](/on-device-ai/). |
 | **Privacy** | *Clear history* forgets what Kvick has learned (your rules stay). |
 
 Things you can also do from the input box, without opening the settings:
 
+- *Set up "gh"* appears when a command needs a setting you have not set yet, and opens it.
 - `add juicessh as j` adds a shortcut to your rules ([shortcuts](/rules/#shortcuts-from-the-input-box)).
 - *Make a rule for "…"*, when nothing matches, writes a rule with the on-device model, or opens your rules with a
   draft to fill in.
 
 ## GitHub
 
-In Kvick's settings, enter your GitHub user name, so `gh croner` means *your-name/croner*. Add the owners to index
+In Kvick's settings, under *Rule packs → github*, enter your GitHub user name, so `gh croner` means *your-name/croner*. Add the owners to index
 (yourself, organizations you work in): Kvick then fetches their public repositories from the GitHub API once a day,
 and `gh cr p` finds `croner-py`. Nothing but the owner names is sent.
