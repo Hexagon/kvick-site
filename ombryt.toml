@@ -15,4 +15,4 @@ theme = "docs"
 strict_links = true
 
 [metas]
-image = "/assets/kvick-share.png"
+image = "/assets/kvick-og.png"

@@ -44,7 +44,7 @@ Sajten är på engelska. Planen i kvick är på svenska.
   `src/_includes/head.html`. Övriga ändringar av temat gör du genom att lägga en fil med samma namn i
   projektet, som i croner-site.
 - **SEO:** varje sida har `title` och en `description` (120–160 tecken, med det någon skulle söka på). Startsidan
-  har `home_title`. FAQ-svaren på startsidan finns också som FAQPage i `head.html`: ändra båda. Delningsbilden är `src/assets/kvick-share.png`, och JSON-LD (SoftwareApplication) finns i
+  har `home_title`. FAQ-svaren på startsidan finns också som FAQPage i `head.html`: ändra båda. Delningsbilden är `src/assets/kvick-og.png`, och JSON-LD (SoftwareApplication) finns i
   `head.html`. Skriv sakligt och konkret, utan överdrifter.
 - `src/_includes/base.html` är en kopia av ombryts docs-tema (v0.1.2) med en enda ändring, `home_title` i `<title>`.
   När ombryt uppdateras: kopiera temats fil på nytt och gör om ändringen, eller ta bort filen om ombryt får stöd

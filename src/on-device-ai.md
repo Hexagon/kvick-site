@@ -1,11 +1,11 @@
 ---
-title: "Edge AI"
-nav_title: "Edge AI"
-description: "Kvick's edge AI: Gemini Nano runs on your phone to pick among close results, turn plain words into shortcuts and write rules. No cloud, no account, nothing sent"
+title: "Edge AI: on-device Gemini Nano, offline, no cloud"
+nav_title: "Edge AI: on-device Gemini Nano, offline, no cloud"
+description: "On-device AI in an Android launcher: Gemini Nano picks among close results and turns plain words into shortcuts and rules. Offline, no cloud, nothing sent."
 nav_order: 5
 ---
 
-# Edge AI
+# Edge AI on your phone
 
 Kvick's AI runs **on your phone**, not in a data center: Gemini Nano, through Android's AICore. Your words never leave
 the device, it works offline and in flight mode, it answers in a moment, and there is no account and no usage limit.
@@ -31,7 +31,7 @@ best result runs, as without a model.
 It is not asked when the best result is an exact alias, or when you chose that result for the same command before.
 And because Kvick learns from what you choose, the same command is rarely uncertain twice.
 
-## 2. Suggesting a new rule
+## 2. Making a shortcut or rule from your words
 
 When nothing matches what you typed, Kvick offers *Make a rule for "…"*.
 
@@ -63,16 +63,18 @@ opens your rules with the suggestion at the end instead, also one that failed a 
 The list of results as you type comes from your rules, aliases and history alone, in a few milliseconds. The model
 only runs after enter, or when you ask for a rule.
 
-## Where it runs
+## Which phones and builds have it
 
 | Build | Model |
 | ----- | ----- |
 | Google Play and GitHub | Gemini Nano through Google's ML Kit, on phones that have it (for example Pixel 9 and later, recent Galaxy phones). It runs on the phone; your commands are not sent anywhere. ML Kit may send Google anonymous metrics about its own use. |
 | F-Droid and IzzyOnDroid | No model yet; a small open model you download yourself is planned. |
 
+The [Windows preview](/download/) has no model yet; Windows AI APIs (Phi Silica) on Copilot+ PCs are planned.
+
 Turn it off in Kvick's settings: *Use the on-device model*.
 
-## Without a model
+## Without a model: F-Droid and older phones
 
 On phones without Gemini Nano, and in the F-Droid build, *Make a rule* still shows. It opens your rules with a draft
 at the end: an alias for one word, or a rule with your first word as the trigger and a placeholder link. Change the
