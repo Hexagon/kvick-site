@@ -29,6 +29,7 @@ kvick-rules före varje bygge och dagligen (se `pages.yml`). Redigera den aldrig
 | `src/privacy.md` | Vad appen faktiskt gör med nätverk och data. Ändras appen, ändra här och datumet. |
 | `src/alternatives.md` | Jämförelse med andra verktyg. Saklig, bara påståenden som går att kontrollera. |
 | `src/roadmap.md` | `kvick/ROADMAP.md` (en sammanfattning, länka till originalet för detaljer) |
+| `src/contributing/` | `CONTRIBUTING.md` i de tre repona (samma riktlinjer, kortare där). Ändra båda. |
 | `src/_data.yaml` | `top_links` och `nav_links` |
 
 Sajten är på engelska. Planen i kvick är på svenska.

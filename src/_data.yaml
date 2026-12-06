@@ -6,6 +6,8 @@ top_links:
     url: /download/
   - title: Rules
     url: /rules/
+  - title: Contribute
+    url: /contributing/
   - title: GitHub
     url: https://github.com/Hexagon/kvick
 nav_links:
