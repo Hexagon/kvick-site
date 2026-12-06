@@ -2,7 +2,7 @@
 title: "Kvick"
 nav_title: "Overview"
 home_title: "Kvick – the command launcher for Android: a gesture and a few keystrokes"
-description: "Kvick is a free, open source command launcher for Android. Swipe from the corner, type gh croner, and the repository opens. Rules you own, ranking that learns, on-device AI, no tracking."
+description: "Kvick is a free, open source command launcher for Android. Swipe from the corner, type gh croner, and the repository opens. Rules you own, ranking that learns, on-device AI, and no tracking in the app."
 nav_order: 0
 ---
 

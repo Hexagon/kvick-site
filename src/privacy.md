@@ -25,7 +25,7 @@ is provided by Google's ML Kit, which may send Google anonymous metrics about th
 commands; see [ML Kit's terms](https://developers.google.com/ml-kit/terms). The F-Droid build contains no Google
 code.
 
-**This website** has no cookies, analytics or tracking.
+**This website** counts visits with WebPulse Analytics. The app itself has no analytics.
 
 **Delete.** *Clear history* in Kvick's settings deletes what it has learned; uninstalling Kvick deletes everything.
 

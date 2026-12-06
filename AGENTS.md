@@ -46,5 +46,6 @@ Sajten är på engelska. Planen i kvick är på svenska.
   När ombryt uppdateras: kopiera temats fil på nytt och gör om ändringen, eller ta bort filen om ombryt får stöd
   för det.
 - Saknas något i ombryt, föreslå det uppströms i Hexagon/ombryt i stället för att bygga runt det här.
-- Ingen spårning eller analys från tredje part utan att fråga först.
+- Besöksstatistik: WebPulse Analytics (skriptet i `head.html`), tillagt på användarens begäran. Ingen annan
+  spårning eller analys från tredje part utan att fråga först. Håll `src/privacy.md` i takt.
 - Planer för sajten finns i [docs/PLAN.md](docs/PLAN.md). Uppdatera den när en punkt är klar eller ändras.
