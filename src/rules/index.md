@@ -37,6 +37,7 @@ open = "https://github.com/{repo}/issues/{n}"
 | `{name}` | one word |
 | `{name...}` | the rest of the words |
 | `{n:int}` | a number |
+| `{n:phone}` | a phone number: `0701234567`, `+46701234567`, `070-1234567` |
 | `{duration}` | `10m`, `90s`, `1h30` (for `action = "timer"`) |
 | `{time}` | `7`, `7:30`, `0730`, `7pm` (for `action = "alarm"`) |
 | other text | itself, such as `#` or `pr` |

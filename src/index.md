@@ -77,6 +77,7 @@ never runs while you type, so typing stays instant. [Edge AI](/on-device-ai/)
 | `s hotspot`, `s bt`, `s juicessh` | open the phone's settings, or an app's info |
 | `npm croner`, `jsr hexagon croner`, `crate ombryt`, `mdn array flat` | look up packages and docs |
 | `t 10m`, `a 6:45`, `a 7pm gym` | start a timer, set an alarm |
+| `sms 0701234567 on my way`, `call 0701234567` | write a text, call a number |
 | `c plan my week`, `cc fix the failing test` | a new Claude chat or Claude Code session, with your text filled in |
 | `map ica maxi`, `w typesetting`, `yt kotlin compose` | search maps, Wikipedia, YouTube |
 | `jsr`, `x`, `yt`, `gh` | a trigger alone opens the site |

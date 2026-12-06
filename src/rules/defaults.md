@@ -17,6 +17,7 @@ The source is [kvick-rules](https://github.com/Hexagon/kvick-rules); this page i
 | ------- | ---- | ------- |
 | [`a`](#everyday) | everyday | Set an alarm |
 | [`c`](#ai) | ai | A new Claude chat |
+| [`call`](#phone) | phone | Call a number |
 | [`cc`](#ai) | ai | A new Claude Code session |
 | [`crate`](#dev-docs) | dev-docs | A crate on crates.io |
 | [`gh`](#github) | github | GitHub: repositories, issues, pull requests, CI |
@@ -27,6 +28,7 @@ The source is [kvick-rules](https://github.com/Hexagon/kvick-rules); this page i
 | [`mdn`](#dev-docs) | dev-docs | Search MDN Web Docs |
 | [`npm`](#dev-docs) | dev-docs | A package on npm |
 | [`s`](#phone) | phone | Open a page of the device's settings |
+| [`sms`](#phone) | phone | Write a text message to a number |
 | [`sp`](#media) | media | Search Spotify |
 | [`t`](#everyday) | everyday | Start a timer |
 | [`w`](#everyday) | everyday | Search Wikipedia (short for wp) |
@@ -130,7 +132,7 @@ Music, films and series. Spotify links open in the app when it is installed.
 
 ## phone
 
-The phone itself: pages of its settings.
+The phone itself: pages of its settings, texts and calls.
 
 | Type | Does | Opens |
 | ---- | ---- | ----- |
@@ -139,6 +141,11 @@ The phone itself: pages of its settings.
 | `s bt` | Open a page of the settings, or an app's info | the phone's settings: bluetooth |
 | `s wifi` | Open a page of the settings, or an app's info | the phone's settings: wifi |
 | `s battery` | Open a page of the settings, or an app's info | the phone's settings: battery |
+| `sms 0701234567 on my way` | Write a text message, ready to send in the messaging app | sms:0701234567?body=on%20my%20way |
+| `sms +46701234567 hej` | Write a text message, ready to send in the messaging app | sms:%2B46701234567?body=hej |
+| `sms 0701234567` | Write a text message | sms:0701234567 |
+| `call 0701234567` | Call a number: opens the phone app with it, you press call | tel:0701234567 |
+| `call +46701234567` | Call a number: opens the phone app with it, you press call | tel:%2B46701234567 |
 
 ## social
 
