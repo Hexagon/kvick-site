@@ -6,11 +6,23 @@ nav_order: 2
 
 # Setup
 
+Pick **one** way to open Kvick; Kvick's settings have a button for each.
+
+| | Way | Best when |
+| - | --- | --------- |
+| 1 | **The assistant gesture** (recommended) | You want Kvick everywhere, over any app, with one swipe or long press. |
+| 2 | **A search bar on the home screen** | You mostly start from the home screen. Put it where the phone's search bar is. |
+| 3 | **The side key** (Samsung) | You like a hardware button: double press opens Kvick. |
+
+The Quick Settings tile, selected text and sharing work as extras, whichever you pick.
+
+## 1. The assistant gesture
+
 Kvick opens with one gesture once it is your phone's **digital assistant app**. It then appears whenever you would
 otherwise get the assistant: a swipe up from a bottom corner, or a long press on the home button or power button,
 depending on the phone.
 
-## Make Kvick the digital assistant
+### Make Kvick the digital assistant
 
 Kvick's settings have a button that goes to the right screen. By hand:
 
@@ -25,7 +37,19 @@ assistant".
 
 This replaces Google Gemini or Assistant as what the gesture opens. You can switch back the same way at any time.
 
-## Other ways in
+## 2. A search bar on the home screen
+
+In Kvick's settings, tap *Add the search bar to the home screen*, or long-press the home screen, choose **Widgets**
+and drag *Kvick search bar* in. A tap opens Kvick with the keyboard up. To make it *the* search bar, remove the
+phone's own (long-press it → Remove) if your home screen allows; Pixel's Google bar cannot be removed, so put
+Kvick's just above the dock instead.
+
+## 3. The side key (Samsung)
+
+Settings → Advanced features → Side key → **Double press** → Open app → **Kvick**. Or set **Press and hold** to
+*Digital assistant* after step 1.
+
+## Extras
 
 - **Quick Settings tile:** in Kvick's settings, *Add the Quick Settings tile*, or edit the tiles in Quick Settings and
   drag Kvick in. Pull down, tap.

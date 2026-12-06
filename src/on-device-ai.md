@@ -21,7 +21,15 @@ And because Kvick learns from what you choose, the same command is rarely uncert
 
 ## 2. Suggesting a new rule
 
-When nothing matches what you typed, Kvick offers *Make a rule for "…"*. The model writes a rule, and Kvick checks
+When nothing matches what you typed, Kvick offers *Make a rule for "…"*.
+
+**A shortcut in your own words.** First, the model is asked whether your command asks for a shortcut, such as
+`make j open my ssh app`. It sees your command and the names of your installed apps (on the phone, never sent), and may
+answer with one line, `add JuiceSSH as j`, or `no`. That line is put in the input box, where Kvick reads it exactly as
+if you had typed it ([shortcuts](/rules/#shortcuts-from-the-input-box)); you press enter to add it. The model can
+only rephrase your command, not add anything itself.
+
+**A rule.** Otherwise the model writes a rule, and Kvick checks
 it before you see the button to add it:
 
 - it is one valid rule, and nothing else;

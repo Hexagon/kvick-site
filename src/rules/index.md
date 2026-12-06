@@ -11,9 +11,10 @@ Everything Kvick can do is a rule. The default rules come from
 in Kvick's settings.
 
 ```toml
-# An alias: one word, one link
+# Aliases: one word, one link or app
 [alias]
 cr = "https://github.com/hexagon/croner"
+j = "app:com.sonelli.juicessh"
 
 # A rule: the first word is the trigger, the rest of the words become {q}
 [[rule]]
@@ -44,6 +45,24 @@ are encoded for URLs. `{github_owner}` and other settings can be used as well.
 
 `args = "q..."` is short for `pattern = "{q...}"`. A rule with `resolve = "github_repo"` looks its words up in the
 repository index (see [How it works](/how-it-works/#finding-the-right-repository)).
+
+## Shortcuts from the input box
+
+You do not have to open `rules.toml` for an alias. Type it:
+
+| Type | Adds |
+| ---- | ---- |
+| `add juicessh as j` | `j` opens the JuiceSSH app |
+| `add news.ycombinator.com as hn` | `hn` opens Hacker News |
+| `add gh croner as cr` | `cr` opens what `gh croner` opens |
+| `lägg till spotify som sp` | the same, in Swedish |
+
+Press enter on *Add "j" → JuiceSSH*, and the alias is added under `[alias]` in your `rules.toml`. A name that is a
+default trigger, or already one of yours, is refused. Apps also show up when you type their name: `juice` finds
+JuiceSSH.
+
+With the [on-device model](/on-device-ai/), you can say it in your own words, such as `make j open my ssh app`: under
+*Make a rule*, the model rewrites it as `add JuiceSSH as j` for you to confirm.
 
 ## Default triggers
 

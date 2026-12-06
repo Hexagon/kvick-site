@@ -1,28 +1,61 @@
 ---
 title: "Get Kvick"
-description: "Where to get Kvick for Android: GitHub Releases with Obtainium, IzzyOnDroid, Google Play and F-Droid."
+description: "Install Kvick for Android: download the signed APK from GitHub Releases, verify it, and get updates automatically with Obtainium."
 nav_order: 1
 ---
 
 # Get Kvick
 
 > [!NOTE]
-> The first release is being prepared. Watch [Hexagon/kvick](https://github.com/Hexagon/kvick) on GitHub
-> (Watch → Custom → Releases) to hear when it is out.
+> Kvick is in **beta** (0.1.0-beta.1). Right now you install it from GitHub. Play, IzzyOnDroid and F-Droid come later.
 
-Kvick will be available from these places. The app is the same everywhere; the F-Droid build has no Google code and
-therefore no on-device model yet.
+## Install the APK from GitHub
 
-| Where | Status | |
-| ----- | ------ | - |
-| [GitHub Releases](https://github.com/Hexagon/kvick/releases) | First | Signed APKs. Use [Obtainium](https://github.com/ImranR98/Obtainium) to get updates automatically. |
-| IzzyOnDroid | After the first release | The F-Droid-compatible build, in Neo Store, Droid-ify or F-Droid with the IzzyOnDroid repository. |
-| Google Play | After a closed test | Want to test it before it is public? Open an issue on [GitHub](https://github.com/Hexagon/kvick/issues). |
-| F-Droid | Later | Built by F-Droid from the source code. |
+1. On the phone, open the [latest release](https://github.com/Hexagon/kvick/releases) and expand **Assets**.
+2. Pick one file:
+   - **`kvick-<version>.apk`**: recommended. Includes the on-device model on phones that have Gemini Nano (Pixel 9
+     and later, newer Galaxy phones).
+   - **`kvick-<version>-foss.apk`**: no Google code at all, and so no on-device model. Everything else is the same.
+3. Open the downloaded file. Android asks you to allow installs from your browser the first time: allow it, go back
+   and tap **Install**.
+4. Play Protect may warn that the app is unknown, because it is not from the Play Store yet. Choose **More details →
+   Install anyway**.
 
-Requires Android 10 or later.
+Requires Android 10 or later. You cannot switch between the two files without uninstalling first.
+
+### Check the signature (optional)
+
+Both APKs are signed with the same key, and the release includes `SHA256SUMS`. The signing certificate's SHA-256
+fingerprint is:
+
+```
+35:1B:C8:05:B1:E2:69:D5:48:91:D5:F7:98:63:B9:01:98:29:60:73:93:9B:C4:B6:21:C4:FA:49:8D:C7:2E:68
+```
+
+With the Android SDK: `apksigner verify --print-certs kvick-<version>.apk`. In
+[AppVerifier](https://github.com/soupslurpr/AppVerifier), the package name is `guru.k56.kvick`.
+
+## Get updates automatically with Obtainium
+
+[Obtainium](https://github.com/ImranR98/Obtainium) installs and updates apps straight from GitHub Releases.
+
+1. Install Obtainium, tap **Add app** and paste `https://github.com/Hexagon/kvick`.
+2. Turn on **Include prereleases**: the betas are marked as pre-releases.
+3. To get the foss build, set the APK filter to `foss`. Otherwise leave it empty, and pick the file without `foss`
+   when asked.
+
+## Coming later
+
+| Where | Status |
+| ----- | ------ |
+| IzzyOnDroid | After the beta. The foss build, in Neo Store, Droid-ify or F-Droid with the IzzyOnDroid repository. |
+| Google Play | After a closed test. Want to test it? Open an issue on [GitHub](https://github.com/Hexagon/kvick/issues). |
+| F-Droid | Later. Built by F-Droid from the source code. |
+
+Watch [Hexagon/kvick](https://github.com/Hexagon/kvick) on GitHub (Watch → Custom → Releases) to hear about new
+versions.
 
 ## After installing
 
-Open Kvick once: it shows how to make it your digital assistant, so that a swipe from a bottom corner opens it. See
-[Setup](/setup/) for each phone.
+Open Kvick once. Its settings recommend **one** way to open it: the assistant gesture (recommended), a search bar on
+the home screen, or the Samsung side key. See [Setup](/setup/).

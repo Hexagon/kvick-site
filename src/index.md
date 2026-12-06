@@ -55,6 +55,8 @@ six.
 | `npm croner`, `jsr hexagon croner`, `crate ombryt`, `mdn array flat` | look up packages and docs |
 | `t 10m`, `t 1h30` | start a timer |
 | `map ica maxi`, `wp typesetting`, `yt kotlin compose` | search maps, Wikipedia, YouTube |
+| `juice` | open an installed app by its name |
+| `add juicessh as j` | make `j` open JuiceSSH from now on |
 | anything else | search the web, or make a rule for it |
 
 More rule packs come from the community in [kvick-rules](https://github.com/Hexagon/kvick-rules).

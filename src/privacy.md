@@ -12,6 +12,10 @@ Kvick has no account, no analytics and no ads, and collects no personal data.
 storage on the phone. They are included in your phone's own backup (Android backup), like other app data, unless you
 turn that off.
 
+**Your apps.** To open apps by name (`juice` → JuiceSSH) and to add shortcuts to them, Kvick reads the list of apps
+that have a launcher icon. Nothing else about your apps is read, and the list never leaves the phone; with the
+on-device model, the app names may be part of the model's prompt, on the phone.
+
 **Network.** Kvick connects to the internet in one case: if you list GitHub owners in its settings, it fetches their
 public repositories from `api.github.com` once a day, sending only the owner names. Links you open from Kvick are
 opened by your browser or the app for the link, under their own privacy policies.
