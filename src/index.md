@@ -2,7 +2,7 @@
 title: "Kvick"
 nav_title: "Overview"
 home_title: "Kvick – fast command launcher for Android and Windows, like Raycast or Alfred"
-description: "Kvick is a free, open source quick launcher for Android: open apps, settings, alarms and sites in a few keystrokes. Like Raycast or Alfred, with on-device AI."
+description: "Free, open source quick launcher for Android and Windows: open apps, settings, alarms and sites in a few keystrokes. Like Raycast or Alfred, and it learns."
 nav_order: 0
 ---
 
@@ -10,10 +10,9 @@ nav_order: 0
 
 <p class="lead">A gesture, a few keystrokes, and the right thing happens. Kvick is a free, open source command
 launcher for Android, like Alfred or Raycast for your phone: open apps, settings, alarms, timers and websites from
-the keyboard, with <strong>edge AI</strong> that runs on the phone
-itself.</p>
+the keyboard. It learns your shorthand, and the commands are rules you own.</p>
 
-<p class="links"><a href="/download/">Get Kvick</a> <a href="/on-device-ai/">Edge AI</a> <a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
+<p class="links"><a href="/download/">Get Kvick</a> <a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
 
 > [!NOTE]
 > Kvick is in beta. [Get Kvick](/download/): the APK is on GitHub, free.
@@ -36,20 +35,6 @@ Turning on the hotspot the usual way: pull down, find the tile, long-press, wait
 issue: open the browser, tap the address bar, type, scroll. With Kvick each is one gesture and a few characters, and
 it learns your shorthand, so next time it is even fewer.
 
-## Edge AI, not cloud AI
-
-Kvick's AI is Gemini Nano, running **on your phone** through Android's AICore. Nothing you type is sent anywhere, it
-works offline, and there is no account or quota.
-
-<div class="demo">
-<div><kbd>make j open my ssh app</kbd><span>add JuiceSSH as j, for you to confirm</span></div>
-<div><kbd>so compose state</kbd><span>a new rule, tested before you add it</span></div>
-<div><kbd>gh croner</kbd><span>croner or croner-py? the model picks</span></div>
-</div>
-
-It only ever chooses among Kvick's own results or proposes a shortcut or rule that Kvick checks and you confirm. It
-never runs while you type, so typing stays instant. [Edge AI](/on-device-ai/)
-
 ## Why Kvick
 
 - **One gesture away.** Make Kvick your phone's digital assistant, and a swipe from a bottom corner opens it with
@@ -59,9 +44,6 @@ never runs while you type, so typing stays instant. [Edge AI](/on-device-ai/)
   before: after `gh hexagon croner` once, `gh h c` is enough.
 - **Rules you own.** Every command is a rule in a plain `rules.toml` you can read, edit and keep in git. Add your
   own triggers; on your phone, yours win. [Rules](/rules/)
-- **Edge AI, only when it helps.** When two results are too close to call, the model on your phone picks one; when
-  nothing matches, it turns plain words into a shortcut or writes a rule, which Kvick tests and shows you before
-  adding. It never sends anything anywhere. [Edge AI](/on-device-ai/)
 - **Private by design.** No account, no analytics, no ads. Everything Kvick learns stays on the phone.
   [Privacy](/privacy/)
 - **On your PC too.** The Windows preview sits in the tray and opens with Ctrl+Alt+K, with the same commands and the
@@ -89,6 +71,20 @@ never runs while you type, so typing stays instant. [Edge AI](/on-device-ai/)
 
 Every default command, with examples: [Default rules](/rules/defaults/). More rule packs come from the community in
 [kvick-rules](https://github.com/Hexagon/kvick-rules).
+
+## A little help from the phone's own AI
+
+Kvick does all of the above without AI. On phones with Gemini Nano, it can also help when a command is unclear or
+new, with a model that runs **on the phone**: nothing you type is sent anywhere, and it works offline.
+
+<div class="demo">
+<div><kbd>make j open my ssh app</kbd><span>add JuiceSSH as j, for you to confirm</span></div>
+<div><kbd>so compose state</kbd><span>a new rule, tested before you add it</span></div>
+<div><kbd>gh croner</kbd><span>croner or croner-py? the model picks</span></div>
+</div>
+
+It only ever chooses among Kvick's own results or proposes a shortcut or rule that Kvick checks and you confirm. It
+never runs while you type, so typing stays instant. [Edge AI](/on-device-ai/)
 
 ## Questions
 

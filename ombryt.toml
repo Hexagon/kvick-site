@@ -4,7 +4,7 @@
 [site]
 url = "https://kvick.56k.guru"
 title = "Kvick"
-description = "Kvick is a free, open source quick launcher for Android: open apps, settings, alarms and sites in a few keystrokes. Like Raycast or Alfred, with on-device AI."
+description = "Kvick is a free, open source quick launcher for Android: open apps, settings, alarms and sites in a few keystrokes. Like Raycast or Alfred, and it learns your shorthand."
 language = "en"
 author = { name = "Hexagon", url = "https://github.com/Hexagon" }
 

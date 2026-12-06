@@ -1,14 +1,16 @@
 ---
-title: "Edge AI: on-device Gemini Nano, offline, no cloud"
-nav_title: "Edge AI: on-device Gemini Nano, offline, no cloud"
-description: "On-device AI in an Android launcher: Gemini Nano picks among close results and turns plain words into shortcuts and rules. Offline, no cloud, nothing sent."
+title: "Edge AI in Kvick: optional, on the phone, nothing sent"
+nav_title: "Edge AI"
+description: "Kvick works without AI. On phones with Gemini Nano, an optional on-device model settles close calls and turns plain words into shortcuts. Nothing is sent."
 nav_order: 5
 ---
 
 # Edge AI on your phone
 
-Kvick's AI runs **on your phone**, not in a data center: Gemini Nano, through Android's AICore. Your words never leave
-the device, it works offline and in flight mode, it answers in a moment, and there is no account and no usage limit.
+Kvick is built to work without AI: your rules, aliases and what it has learned decide every result. The model is an
+optional helper for two things the rules cannot settle on their own, and it runs **on your phone**, not in a data
+center: Gemini Nano, through Android's AICore. Your words never leave the device, it works offline and in flight mode,
+it answers in a moment, and there is no account and no usage limit.
 
 | | Edge AI in Kvick | A cloud assistant |
 | - | ---------------- | ----------------- |
@@ -18,8 +20,8 @@ the device, it works offline and in flight mode, it answers in a moment, and the
 | Account, quota | None | Usually both |
 | What it may do | Pick among Kvick's own results, or propose a shortcut or rule that Kvick checks and you confirm | Whatever it answers |
 
-Kvick works fully without the model, and the rules always decide what can happen. On phones that have it (Pixel 9
-and later, Galaxy S25 and S26, and others), Kvick uses it in exactly two places.
+The rules always decide what can happen. On phones that have the model (Pixel 9 and later, Galaxy S25 and S26, and
+others), Kvick uses it in exactly two places.
 
 ## 1. Picking among close results
 
