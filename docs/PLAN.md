@@ -35,7 +35,8 @@ repot ensamt. Adressen är **kvick.56k.guru**.
 - Sökord sajten ska ranka på: "command launcher Android", "Alfred for Android", "Raycast for Android", "open GitHub
   repo Android shortcut", "Android assistant alternative", "F-Droid launcher".
 - En sida per regelpaket när galleriet finns ("Kvick for GitHub", "Kvick for npm"), som kan hittas i sök.
-- En jämförelsesida (Kvick vs Gemini/Assistant, Kvaesitso, Tasker), saklig, i stil med croner-sites *comparison*.
+- [x] En jämförelsesida (`/alternatives/`: sökstartare, Gemini/Assistant, Tasker, webbläsargenvägar), saklig.
+- [x] FAQPage och utökad SoftwareApplication (JSON-LD) på startsidan; titel och beskrivning riktade mot "Raycast/Alfred for Android", "quick launcher".
 - En kort demo-film (20 s, `gh croner py` med en gest) på startsidan och i Play-listningen.
 - Lansering: Show HN, r/androidapps, r/fossdroid, Mastodon. Skicka in till IzzyOnDroid och F-Droid, och be om
   omnämnande i XDA och Android Police.

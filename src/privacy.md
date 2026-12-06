@@ -1,7 +1,7 @@
 ---
 title: "Privacy"
 description: "Kvick's privacy policy: no account, no analytics, no ads. What you type and what Kvick learns stays on your phone."
-nav_order: 6
+nav_order: 7
 ---
 
 # Privacy

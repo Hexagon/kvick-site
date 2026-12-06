@@ -1,15 +1,16 @@
 ---
 title: "Kvick"
 nav_title: "Overview"
-home_title: "Kvick – the command launcher for Android: a gesture and a few keystrokes"
-description: "Kvick is a free, open source command launcher for Android with edge AI: Gemini Nano on your phone, nothing sent to the cloud. Rules you own, ranking that learns"
+home_title: "Kvick – fast command launcher for Android, like Raycast or Alfred"
+description: "Kvick is a free, open source quick launcher for Android: open apps, settings, alarms and sites in a few keystrokes. Like Raycast or Alfred, with on-device AI."
 nav_order: 0
 ---
 
 # Kvick
 
 <p class="lead">A gesture, a few keystrokes, and the right thing happens. Kvick is a free, open source command
-launcher for Android, like Alfred or Raycast for your phone, with <strong>edge AI</strong> that runs on the phone
+launcher for Android, like Alfred or Raycast for your phone: open apps, settings, alarms, timers and websites from
+the keyboard, with <strong>edge AI</strong> that runs on the phone
 itself.</p>
 
 <p class="links"><a href="/download/">Get Kvick</a> <a href="/on-device-ai/">Edge AI</a> <a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
@@ -88,6 +89,9 @@ Every default command, with examples: [Default rules](/rules/defaults/). More ru
 
 ## Questions
 
+**Is there a Raycast or Alfred for Android?** Kvick is built for exactly that: one gesture opens a command box,
+a few letters open an app, a settings page or a search. [How Kvick compares](/alternatives/)
+
 **Is Kvick a launcher replacement?** No. It is a small input box that opens over whatever you are doing, and closes
 when it has done its job. Keep the home screen you have.
 
@@ -96,6 +100,8 @@ you list.
 
 **Which phones?** Android 10 and later. The edge AI needs a phone with Gemini Nano (for example Pixel 9 and later,
 Galaxy S25 and S26); everything else works on all phones.
+
+**Is it free?** Yes, free and open source, with no ads and no in-app purchases.
 
 **Is there a desktop version?** Windows, Linux and a browser extension are planned, sharing the same rules. Android
 comes first. [Roadmap](/roadmap/)

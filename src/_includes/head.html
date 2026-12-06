@@ -3,8 +3,21 @@
 <meta name="theme-color" content="#0f766e">
 <script async src="https://track.webpulseanalytics.com/client/6b14c478b5f7bbc9bcc4d892" type="module"></script>
 {% if url == "/" %}<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Kvick","operatingSystem":"Android",
-"applicationCategory":"UtilitiesApplication","description":{{ site.description | tojson }},"url":"{{ site.url }}/",
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Kvick","alternateName":"Kvick command launcher",
+"operatingSystem":"Android 10+","applicationCategory":"UtilitiesApplication","applicationSubCategory":"Launcher",
+"description":{{ site.description | tojson }},"url":"{{ site.url }}/","downloadUrl":"https://github.com/Hexagon/kvick/releases",
+"isAccessibleForFree":true,"license":"https://www.gnu.org/licenses/gpl-3.0.html","image":"{{ site.url }}/assets/kvick-share.png",
+"featureList":["Open apps, settings pages, alarms, timers and websites with short typed commands","Opens with the assistant gesture, a home screen search bar or a Quick Settings tile","Ranking that learns your shorthand","Rules in a plain TOML file you own","On-device AI with Gemini Nano, nothing sent to the cloud","No account, no ads"],
+"keywords":"android launcher, quick launcher, command launcher, raycast for android, alfred for android, app search, shortcuts, edge ai",
 "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
 "author":{"@type":"Person","name":"Hexagon","url":"https://github.com/Hexagon"},"codeRepository":"https://github.com/Hexagon/kvick"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is there a Raycast or Alfred for Android?","acceptedAnswer":{"@type":"Answer","text":"Kvick is built for exactly that: one gesture opens a command box, and a few letters open an app, a settings page or a search."}},
+{"@type":"Question","name":"Is Kvick a launcher replacement?","acceptedAnswer":{"@type":"Answer","text":"No. It is a small input box that opens over whatever you are doing and closes when it has done its job. Keep the home screen you have."}},
+{"@type":"Question","name":"Does Kvick need the internet?","acceptedAnswer":{"@type":"Answer","text":"No. Only the optional GitHub repository index is fetched from GitHub, for the owners you list."}},
+{"@type":"Question","name":"Which phones does Kvick run on?","acceptedAnswer":{"@type":"Answer","text":"Android 10 and later. The edge AI needs a phone with Gemini Nano, for example Pixel 9 and later or Galaxy S25 and S26; everything else works on all phones."}},
+{"@type":"Question","name":"Is Kvick free?","acceptedAnswer":{"@type":"Answer","text":"Yes, free and open source (GPL-3.0), with no ads and no in-app purchases."}}
+]}
 </script>{% endif %}

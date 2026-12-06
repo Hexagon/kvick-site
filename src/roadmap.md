@@ -1,7 +1,7 @@
 ---
 title: "Roadmap"
 description: "What is done and what is next for Kvick: Android first, then Windows, Linux and a browser extension."
-nav_order: 7
+nav_order: 8
 ---
 
 # Roadmap
