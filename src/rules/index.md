@@ -77,6 +77,8 @@ way in every later version. Changes to the registry need the maintainer's review
 | `npm`, `jsr`, `crate`, `mdn` | dev-docs | packages and docs |
 | `t` | everyday | timer |
 | `map`, `wp`, `yt` | everyday | maps, Wikipedia, YouTube |
+| `sp`, `imdb` | media | search Spotify, IMDb |
+| `ig`, `x` | social | a profile on Instagram or X, in the app if installed |
 
 ## Your own triggers win
 
@@ -89,5 +91,5 @@ or one you use: it only adds new ones, after you have seen them.
 ## Rule packs
 
 Packs are sets of rules for a purpose, in [kvick-rules](https://github.com/Hexagon/kvick-rules): **github**,
-**dev-docs** and **everyday** so far. Every rule there has examples, and every example is tested against Kvick's engine
+**dev-docs**, **everyday**, **media** and **social** so far. Every rule there has examples, and every example is tested against Kvick's engine
 on each change. New packs are pull requests to that repository.

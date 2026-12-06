@@ -55,6 +55,8 @@ six.
 | `npm croner`, `jsr hexagon croner`, `crate ombryt`, `mdn array flat` | look up packages and docs |
 | `t 10m`, `t 1h30` | start a timer |
 | `map ica maxi`, `wp typesetting`, `yt kotlin compose` | search maps, Wikipedia, YouTube |
+| `sp daft punk`, `imdb dune` | search Spotify, IMDb |
+| `ig natgeo`, `x @nasa` | open a profile, in the Instagram or X app if you have it |
 | `juice` | open an installed app by its name |
 | `add juicessh as j` | make `j` open JuiceSSH from now on |
 | anything else | search the web, or make a rule for it |
