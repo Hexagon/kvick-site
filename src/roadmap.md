@@ -12,6 +12,6 @@ and the same `rules.toml`. The full list is in [kvick/ROADMAP.md](https://github
 | | |
 | - | - |
 | **Done** | The rule engine and its tests; the Android app: assistant gesture, Quick Settings tile, selected text and share, the GitHub index, ranking that learns, on-device AI for close calls and suggested rules; installed apps as results, shortcuts with `add <app> as <name>`, a home screen search bar, alarms and phone settings; settings with a page per topic; betas on GitHub; a Windows preview in the tray with a shortcut you can change |
-| **Now** | Testing the betas on phones and PCs; then IzzyOnDroid |
-| **Next** | Google Play (after a closed test) and F-Droid; calls and messages; an open model for the F-Droid build; a code-signed Windows build on winget |
+| **Now** | Testing the betas on phones and PCs; Kvick's results in the phone's own search (Samsung Finder), as an experiment; then IzzyOnDroid |
+| **Next** | A rule editor in the settings (with `rules.toml` still there); spaces instead of `/` (`gh cross-org image`); suggestions from your history word by word (`g h c` → `gh hexagon croner`); example commands as the placeholder in the box and the home screen search bar; Google Play (after a closed test) and F-Droid; calls and messages; an open model for the F-Droid build; a code-signed Windows build on winget |
 | **Later** | Linux (packages, and a shortcut through the desktop environment), an on-device model on Windows (Copilot+ PCs), a browser extension (`k gh croner` in the address bar) |
