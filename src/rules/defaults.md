@@ -114,7 +114,7 @@ Settings, in Kvick's settings under *Rule packs → github*:
 
 | Setting | | Default |
 | ------- | - | ------- |
-| Your GitHub user or organization (`github_owner`) | **Needed.** gh croner opens <this>/croner. | – |
+| Your GitHub user or organization (`github_owner`) | **Needed.** gh croner opens &lt;this&gt;/croner. | – |
 | Owners to index (`github_index`) | Their public repositories are fetched from the GitHub API once a day, so gh cr p finds croner-py. Only these names are sent. Comma separated. | – |
 
 ## media

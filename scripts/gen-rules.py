@@ -32,7 +32,7 @@ def target(ex):
 
 
 def cell(text):
-    return text.replace("|", "\\|")
+    return text.replace("|", "\\|").replace("<", "&lt;").replace(">", "&gt;")
 
 
 lines = [
