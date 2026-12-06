@@ -46,6 +46,14 @@ are encoded for URLs. `{github_owner}` and other settings can be used as well.
 `args = "q..."` is short for `pattern = "{q...}"`. A rule with `resolve = "github_repo"` looks its words up in the
 repository index (see [How it works](/how-it-works/#finding-the-right-repository)).
 
+## Actions and subcommands
+
+Besides `open`, a rule can have an `action`: `timer` (`t 10m`) or `settings`, which opens a page of the phone's
+settings by name (`s hotspot`, `s bt`, `s battery`), or an app's info page (`s juicessh`).
+
+A pattern of plain words beats a placeholder for the same trigger, so `gh feed` opens your feed rather than a
+repository called `feed`; that one is still `gh hexagon feed`. Default subcommands are as permanent as triggers.
+
 ## Shortcuts from the input box
 
 You do not have to open `rules.toml` for an alias. Type it:
@@ -73,9 +81,10 @@ way in every later version. Changes to the registry need the maintainer's review
 
 | Trigger | Pack | |
 | ------- | ---- | - |
-| `gh` | github | repositories, `#42`, `pr`, `issues`, `actions` |
+| `gh` | github | repositories, `#42`, `pr`, `issues`, `actions`; your own `feed`, `notifications`, `settings`, `pulls`, `issues`, `stars`, `new` |
 | `npm`, `jsr`, `crate`, `mdn` | dev-docs | packages and docs |
 | `t` | everyday | timer |
+| `s` | phone | the phone's settings: `s hotspot`, `s bt`, `s wifi`; `s <app>` for its app info |
 | `map`, `wp`, `yt` | everyday | maps, Wikipedia, YouTube |
 | `sp`, `imdb` | media | search Spotify, IMDb |
 | `ig`, `x` | social | a profile on Instagram or X, in the app if installed |
@@ -91,5 +100,5 @@ or one you use: it only adds new ones, after you have seen them.
 ## Rule packs
 
 Packs are sets of rules for a purpose, in [kvick-rules](https://github.com/Hexagon/kvick-rules): **github**,
-**dev-docs**, **everyday**, **media** and **social** so far. Every rule there has examples, and every example is tested against Kvick's engine
+**dev-docs**, **everyday**, **media**, **phone** and **social** so far. Every rule there has examples, and every example is tested against Kvick's engine
 on each change. New packs are pull requests to that repository.

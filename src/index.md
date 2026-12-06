@@ -52,6 +52,8 @@ six.
 | Type | To |
 | ---- | -- |
 | `gh croner`, `gh croner pr`, `gh croner #42` | open GitHub repositories, pull requests, issues, CI |
+| `gh feed`, `gh notifications`, `gh stars` | your own pages on GitHub |
+| `s hotspot`, `s bt`, `s juicessh` | open the phone's settings, or an app's info |
 | `npm croner`, `jsr hexagon croner`, `crate ombryt`, `mdn array flat` | look up packages and docs |
 | `t 10m`, `t 1h30` | start a timer |
 | `map ica maxi`, `wp typesetting`, `yt kotlin compose` | search maps, Wikipedia, YouTube |
