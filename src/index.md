@@ -20,7 +20,8 @@ Swipe up from a bottom corner, type a few characters, press enter. Done before y
 
 <div class="demo">
 <div><kbd>s hotspot</kbd><span>straight to the hotspot settings</span></div>
-<div><kbd>t 10m</kbd><span>a ten-minute timer, running</span></div>
+<div><kbd>a 6:45</kbd><span>an alarm at 06:45</span></div>
+<div><kbd>c plan my week</kbd><span>a new Claude chat, text filled in</span></div>
 <div><kbd>sp daft punk</kbd><span>Daft Punk, in the Spotify app</span></div>
 <div><kbd>x @nasa</kbd><span>NASA on X, in the app if you have it</span></div>
 <div><kbd>w aurora</kbd><span>Aurora on Wikipedia</span></div>
@@ -57,7 +58,8 @@ it learns your shorthand, so next time it is even fewer.
 | `gh feed`, `gh notifications`, `gh stars` | your own pages on GitHub |
 | `s hotspot`, `s bt`, `s juicessh` | open the phone's settings, or an app's info |
 | `npm croner`, `jsr hexagon croner`, `crate ombryt`, `mdn array flat` | look up packages and docs |
-| `t 10m`, `t 1h30` | start a timer |
+| `t 10m`, `a 6:45`, `a 7pm gym` | start a timer, set an alarm |
+| `c plan my week`, `cc fix the failing test` | a new Claude chat or Claude Code session, with your text filled in |
 | `map ica maxi`, `w typesetting`, `yt kotlin compose` | search maps, Wikipedia, YouTube |
 | `jsr`, `x`, `yt`, `gh` | a trigger alone opens the site |
 | `sp daft punk`, `imdb dune` | search Spotify, IMDb |

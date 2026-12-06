@@ -15,6 +15,9 @@ The source is [kvick-rules](https://github.com/Hexagon/kvick-rules); this page i
 
 | Trigger | Pack | Meaning |
 | ------- | ---- | ------- |
+| [`a`](#everyday) | everyday | Set an alarm |
+| [`c`](#ai) | ai | A new Claude chat |
+| [`cc`](#ai) | ai | A new Claude Code session |
 | [`crate`](#dev-docs) | dev-docs | A crate on crates.io |
 | [`gh`](#github) | github | GitHub: repositories, issues, pull requests, CI |
 | [`ig`](#social) | social | An Instagram profile |
@@ -30,6 +33,17 @@ The source is [kvick-rules](https://github.com/Hexagon/kvick-rules); this page i
 | [`wp`](#everyday) | everyday | Search Wikipedia |
 | [`x`](#social) | social | A profile on X |
 | [`yt`](#everyday) | everyday | Search YouTube |
+
+## ai
+
+Start a conversation with an AI assistant, with your text filled in for you to send. Opens the app when it is installed.
+
+| Type | Does | Opens |
+| ---- | ---- | ----- |
+| `c explain cron syntax` | New Claude chat with this text | claude.ai/new?q=explain%20cron%20syntax |
+| `c` | New Claude chat | claude.ai/new |
+| `cc fix the failing test` | New Claude Code session with this text | claude.ai/code/new?q=fix%20the%20failing%20test |
+| `cc` | Claude Code | claude.ai/code |
 
 ## dev-docs
 
@@ -48,12 +62,17 @@ Package registries and documentation.
 
 ## everyday
 
-Timers, maps and lookups.
+Timers, alarms, maps and lookups.
 
 | Type | Does | Opens |
 | ---- | ---- | ----- |
 | `t 10m` | Start a timer | a timer, 10m |
 | `t 1h30` | Start a timer | a timer, 1h 30m |
+| `a 7` | Set an alarm, in the phone's clock app | an alarm at 07:00 |
+| `a 6:45` | Set an alarm, in the phone's clock app | an alarm at 06:45 |
+| `a 0730` | Set an alarm, in the phone's clock app | an alarm at 07:30 |
+| `a 7pm` | Set an alarm, in the phone's clock app | an alarm at 19:00 |
+| `a 6:45 gym` | Set an alarm with a label | an alarm at 06:45 |
 | `map ica maxi` | Search in the map app | geo:0,0?q=ica+maxi |
 | `wp typesetting` | Search Wikipedia | en.wikipedia.org/w/index.php?search=typesetting |
 | `yt kotlin compose` | Search YouTube | youtube.com/results?search_query=kotlin+compose |

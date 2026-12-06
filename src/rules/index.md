@@ -38,6 +38,7 @@ open = "https://github.com/{repo}/issues/{n}"
 | `{name...}` | the rest of the words |
 | `{n:int}` | a number |
 | `{duration}` | `10m`, `90s`, `1h30` (for `action = "timer"`) |
+| `{time}` | `7`, `7:30`, `0730`, `7pm` (for `action = "alarm"`) |
 | other text | itself, such as `#` or `pr` |
 
 In `open`, words are joined with `-` (`croner py` → `croner-py`); `{q|join:+}` joins them with `+`, for searches. Words
@@ -48,7 +49,8 @@ repository index (see [How it works](/how-it-works/#finding-the-right-repository
 
 ## Actions and subcommands
 
-Besides `open`, a rule can have an `action`: `timer` (`t 10m`) or `settings`, which opens a page of the phone's
+Besides `open`, a rule can have an `action`: `timer` (`t 10m`), `alarm` (`a 6:45 gym`, in the phone's clock app) or
+`settings`, which opens a page of the phone's
 settings by name (`s hotspot`, `s bt`, `s battery`), or an app's info page (`s juicessh`).
 
 A pattern of plain words beats a placeholder for the same trigger, so `gh feed` opens your feed rather than a
@@ -93,5 +95,5 @@ or one you use: it only adds new ones, after you have seen them.
 ## Rule packs
 
 Packs are sets of rules for a purpose, in [kvick-rules](https://github.com/Hexagon/kvick-rules): **github**,
-**dev-docs**, **everyday**, **media**, **phone** and **social** so far. Every rule there has examples, and every example is tested against Kvick's engine
+**ai**, **dev-docs**, **everyday**, **media**, **phone** and **social** so far. Every rule there has examples, and every example is tested against Kvick's engine
 on each change. New packs are pull requests to that repository.

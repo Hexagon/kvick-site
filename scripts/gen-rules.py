@@ -23,6 +23,8 @@ def target(ex):
         s = ex.get("seconds", 0)
         h, m, sec = s // 3600, s % 3600 // 60, s % 60
         return "a timer, " + " ".join(f"{v}{u}" for v, u in ((h, "h"), (m, "m"), (sec, "s")) if v)
+    if ex.get("action") == "alarm":
+        return f"an alarm at {ex.get('time', '')}"
     if ex.get("action") == "settings":
         page = ex.get("page") or "main"
         return f"the phone's settings: {page}"
