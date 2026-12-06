@@ -62,7 +62,8 @@ Instagram, X, GitHub), and reaches things a browser cannot: settings pages, alar
 - You want to replace your home screen: use a launcher.
 - You want answers, not destinations: use an assistant or a search engine.
 - You want things to happen on their own: use an automation app.
-- You need iPhone or desktop: Kvick is Android only for now. Windows, Linux and a browser extension are on the
-  [roadmap](/roadmap/).
+- You need iPhone or Mac: Kvick is for Android, with a Windows preview. Linux and a browser extension are on the
+  [roadmap](/roadmap/). On Windows, PowerToys Command Palette is a good alternative; Kvick's difference is the same
+  commands and `rules.toml` on your phone and your PC.
 
 Want to try it? [Get Kvick](/download/), free, from GitHub.

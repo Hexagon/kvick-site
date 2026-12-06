@@ -1,7 +1,7 @@
 ---
 title: "Kvick"
 nav_title: "Overview"
-home_title: "Kvick – fast command launcher for Android, like Raycast or Alfred"
+home_title: "Kvick – fast command launcher for Android and Windows, like Raycast or Alfred"
 description: "Kvick is a free, open source quick launcher for Android: open apps, settings, alarms and sites in a few keystrokes. Like Raycast or Alfred, with on-device AI."
 nav_order: 0
 ---
@@ -64,6 +64,8 @@ never runs while you type, so typing stays instant. [Edge AI](/on-device-ai/)
   adding. It never sends anything anywhere. [Edge AI](/on-device-ai/)
 - **Private by design.** No account, no analytics, no ads. Everything Kvick learns stays on the phone.
   [Privacy](/privacy/)
+- **On your PC too.** The Windows preview sits in the tray and opens with Ctrl+Alt+K, with the same commands and the
+  same `rules.toml`. [Get Kvick](/download/#windows-preview)
 - **Free and open source** (GPL-3.0), with a build for F-Droid that contains no Google code.
 
 ## What you can do with it
@@ -103,5 +105,5 @@ Galaxy S25 and S26); everything else works on all phones.
 
 **Is it free?** Yes, free and open source, with no ads and no in-app purchases.
 
-**Is there a desktop version?** Windows, Linux and a browser extension are planned, sharing the same rules. Android
-comes first. [Roadmap](/roadmap/)
+**Is there a desktop version?** Yes, a Windows preview: Kvick in the tray, opened with Ctrl+Alt+K, with the same
+commands and rules as on your phone. [Get it](/download/#windows-preview). Linux and a browser extension are planned. [Roadmap](/roadmap/)

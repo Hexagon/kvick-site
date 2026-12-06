@@ -1,6 +1,6 @@
 ---
 title: "Privacy"
-description: "Kvick's privacy policy: no account, no analytics, no ads. What you type and what Kvick learns stays on your phone."
+description: "Kvick's privacy policy: no account, no analytics, no ads. What you type and what Kvick learns stays on your phone or PC."
 nav_order: 7
 ---
 
@@ -12,8 +12,11 @@ Kvick has no account, no analytics and no ads, and collects no personal data.
 storage on the phone. They are included in your phone's own backup (Android backup), like other app data, unless you
 turn that off.
 
+**On Windows,** the same data is in your user folder, `%APPDATA%\Kvick`, and stays on the PC. Uninstalling
+Kvick leaves that folder, so your rules survive a reinstall; delete it to remove everything.
+
 **Your apps.** To open apps by name (`juice` → JuiceSSH) and to add shortcuts to them, Kvick reads the list of apps
-that have a launcher icon. Nothing else about your apps is read, and the list never leaves the phone; with the
+that have a launcher icon (on Windows: the apps in the Start menu). Nothing else about your apps is read, and the list never leaves the phone; with the
 on-device model, the app names may be part of the model's prompt, on the phone.
 
 **Network.** Kvick connects to the internet in one case: if you list GitHub owners in its settings, it fetches their
@@ -29,4 +32,4 @@ code.
 
 **Delete.** *Clear history* in Kvick's settings deletes what it has learned; uninstalling Kvick deletes everything.
 
-Questions: [open an issue](https://github.com/Hexagon/kvick/issues). Last changed 2026-12-06.
+Questions: [open an issue](https://github.com/Hexagon/kvick/issues). Last changed 2026-12-06 (Windows).

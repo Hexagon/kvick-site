@@ -1,6 +1,6 @@
 ---
 title: "Get Kvick"
-description: "Install Kvick for Android: download the signed APK from GitHub Releases, verify it, and get updates automatically with Obtainium."
+description: "Install Kvick: the signed APK for Android from GitHub Releases, with Obtainium for updates, and the Windows preview as an MSI or a portable zip."
 nav_order: 1
 ---
 
@@ -44,6 +44,21 @@ With the Android SDK: `apksigner verify --print-certs kvick-<version>.apk`. In
 3. To get the foss build, set the APK filter to `foss`. Otherwise leave it empty, and pick the file without `foss`
    when asked.
 
+## Windows (preview)
+
+From **0.1.0-beta.6**, each release also has Kvick for Windows: the same commands, packs and `rules.toml`, in the
+tray, opened with a keyboard shortcut from anywhere.
+
+1. Open the [latest release](https://github.com/Hexagon/kvick/releases) and download one file:
+   - **`kvick-<version>-windows.msi`**: installs for your user only, without admin rights, with a Start menu entry.
+   - **`kvick-<version>-windows.zip`**: portable. Unzip it anywhere and run `Kvick.exe`.
+2. Windows SmartScreen warns that the app is unrecognized, because it is not code-signed yet. Choose **More info →
+   Run anyway**. It asks once.
+3. Kvick starts in the tray and opens its settings. Press **Ctrl+Alt+K** anywhere to open the input box.
+
+Windows 10 or 11, 64-bit. The download includes its own Java runtime; nothing else to install. To update, install the
+new MSI over the old one, or replace the folder. [Setup on Windows](/setup/#windows)
+
 ## Coming later
 
 | Where | Status |
@@ -51,6 +66,7 @@ With the Android SDK: `apksigner verify --print-certs kvick-<version>.apk`. In
 | IzzyOnDroid | After the beta. The foss build, in Neo Store, Droid-ify or F-Droid with the IzzyOnDroid repository. |
 | Google Play | After a closed test. Want to test it? Open an issue on [GitHub](https://github.com/Hexagon/kvick/issues). |
 | F-Droid | Later. Built by F-Droid from the source code. |
+| winget, code-signed Windows build | After the Windows preview has been tested. |
 
 Watch [Hexagon/kvick](https://github.com/Hexagon/kvick) on GitHub (Watch → Custom → Releases) to hear about new
 versions.

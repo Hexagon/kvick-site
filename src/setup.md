@@ -1,12 +1,13 @@
 ---
 title: "Setup"
-description: "Open Kvick with one gesture: make it the digital assistant on Pixel, Samsung and other Android phones, or add the Quick Settings tile."
+description: "Set up Kvick: the assistant gesture on Pixel and Samsung, a home screen search bar, Quick Settings, and a global shortcut (Ctrl+Alt+K) on Windows."
 nav_order: 2
 ---
 
 # Setup
 
-Pick **one** way to open Kvick; Kvick's settings have a button for each.
+On Android, pick **one** way to open Kvick; Kvick's settings have a button for each. On a PC, see
+[Windows](#windows).
 
 | | Way | Best when |
 | - | --- | --------- |
@@ -59,15 +60,20 @@ Settings → Advanced features → Side key → **Double press** → Open app �
 
 ## Kvick's settings
 
-Open them from the ⚙ next to the input box, or from Kvick's icon the first time. Top to bottom:
+Open them from the ⚙ next to the input box, or from Kvick's icon the first time. The main page shows what is set
+(how Kvick opens, how many packs are on, the model's status) and, until you have picked a way to open Kvick, a card
+to set one up. Each row opens a page:
 
-| Section | What you do there |
-| ------- | ----------------- |
+| Page | What you do there |
+| ---- | ----------------- |
 | **Opening Kvick** | Pick one way in (see above): a button to the assistant settings, *Add the search bar to the home screen*, *Add the Quick Settings tile*, and *Try it*. |
 | **Rule packs** | Every pack of default commands, with a page each: its settings, its commands, and a switch to turn it off. GitHub's user name and index are under *github*, the Wikipedia language under *everyday*. |
-| **Your rules** | Your own `rules.toml`: aliases, rules, and defaults such as `wikipedia_lang = "sv"`. *Save* checks it first and shows any error. *Syntax* opens [Rules](/rules/); the default triggers are listed below the editor. |
-| **On-device model** | Whether the phone has Gemini Nano, *Download the model* when it can, and *Use the on-device model* to turn it off. See [Edge AI](/on-device-ai/). |
+| **Your rules** | Your own `rules.toml`: aliases, rules, and defaults such as `wikipedia_lang = "sv"`. *Save* checks it first and shows any error. *Syntax* opens [Rules](/rules/). |
+| **On-device model** | Whether the phone has Gemini Nano and why not, *Download the model* with its progress, and *Use the on-device model* to turn it off. See [Edge AI](/on-device-ai/). |
 | **Privacy** | *Clear history* forgets what Kvick has learned (your rules stay). |
+| **About** | The version, what's new, and where to report a problem. |
+
+The input box starts empty each time you open Kvick.
 
 Things you can also do from the input box, without opening the settings:
 
@@ -81,3 +87,23 @@ Things you can also do from the input box, without opening the settings:
 In Kvick's settings, under *Rule packs → github*, enter your GitHub user name, so `gh croner` means *your-name/croner*. Add the owners to index
 (yourself, organizations you work in): Kvick then fetches their public repositories from the GitHub API once a day,
 and `gh cr p` finds `croner-py`. Nothing but the owner names is sent.
+
+## Windows
+
+Kvick for Windows is a preview ([download](/download/#windows-preview)). It lives in the tray, the notification
+area next to the clock.
+
+- **Open it:** press **Ctrl+Alt+K** anywhere. Type, use ↑↓ to choose, Enter to open, Esc to close. Clicking
+  elsewhere closes it too. Starting Kvick again (the Start menu, `Kvick.exe`) also opens it.
+- **Change the shortcut:** *Settings → General → Keyboard shortcut*: click it and press the new one. It needs Ctrl,
+  Alt or Win plus a letter, a digit, Space or F1–F12. If another program has it, Kvick says so and keeps the old one.
+  Win+K, Win+Space and Alt+Space are taken by Windows and other tools; Ctrl+Alt+K is free on most PCs.
+- **Start with Windows:** a switch on the same page. Kvick then starts in the tray when you sign in.
+- **What works as on Android:** every pack, your `rules.toml` (copy it between phone and PC), `add notepad as n`,
+  installed apps by name, and ranking that learns. `s wifi`, `s bt`, `s display` and the other settings pages open
+  Windows Settings.
+- **What differs:** timers and alarms (`t 10m`, `a 7:30`) run in Kvick and come as notifications, so Kvick must be
+  running. There is no on-device model on Windows yet; *Make a rule* opens your rules with a draft.
+- **Files:** `%APPDATA%\Kvick` holds `settings.json`, `rules.toml` and the history. *Settings → General → Open the
+  folder*.
+
