@@ -56,5 +56,12 @@ only runs after enter, or when you ask for a rule.
 
 Turn it off in Kvick's settings: *Use the on-device model*.
 
+## Without a model
+
+On phones without Gemini Nano, and in the F-Droid build, *Make a rule* still shows. It opens your rules with a draft
+at the end: an alias for one word, or a rule with your first word as the trigger and a placeholder link. Change the
+link and tap *Save*; nothing is saved before that. `add juicessh as j` works without a model, and the web search,
+in your default browser, is always the last result.
+
 The full description, with the code it refers to, is in
 [docs/local-inference.md](https://github.com/Hexagon/kvick/blob/main/docs/local-inference.md).
