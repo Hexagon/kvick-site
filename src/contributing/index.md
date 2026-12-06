@@ -15,6 +15,7 @@ site are all welcome. This page says where each kind of contribution goes; the p
 | ----------- | ----- | --- |
 | Report a bug or a crash | [kvick issues](https://github.com/Hexagon/kvick/issues) | [Bugs and ideas](#bugs-and-ideas) below |
 | Suggest a feature | [kvick issues](https://github.com/Hexagon/kvick/issues) | [Bugs and ideas](#bugs-and-ideas) below |
+| Suggest a default command, without git | [kvick-rules issues](https://github.com/Hexagon/kvick-rules/issues/new?template=command.yml) | [Rule packs](/contributing/rules/#suggest-a-command-without-git) |
 | Add or fix a default command (`gh`, `yt`, `sms` …) | [kvick-rules](https://github.com/Hexagon/kvick-rules) | [Rule packs](/contributing/rules/) |
 | Change the app or the engine | [kvick](https://github.com/Hexagon/kvick) | [The app](/contributing/app/) |
 | Fix or improve this website | [kvick-site](https://github.com/Hexagon/kvick-site) | [The website](/contributing/site/) |

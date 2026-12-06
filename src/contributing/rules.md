@@ -11,7 +11,23 @@ The default commands live in [kvick-rules](https://github.com/Hexagon/kvick-rule
 `packs/`, and the registry of default triggers in `triggers.toml`. The syntax is described in [Rules](/rules/),
 and [Default rules](/rules/defaults/) lists every pack as it is today.
 
-## A new command or pack
+## Suggest a command, without git
+
+Open a [*Suggest a command*](https://github.com/Hexagon/kvick-rules/issues/new?template=command.yml) issue in
+kvick-rules and fill in the form: the trigger, the pack, the pattern, the link, a short description and examples.
+
+1. A bot checks the answers, runs your examples against the engine and replies with the rule as TOML. If something
+   is wrong, the issue gets the `needs-changes` label and the reply says what: edit the issue, and the reply is
+   updated.
+2. The maintainer decides whether the command belongs in the defaults. If it does, they add the `accepted` label.
+3. The bot then writes the rule into the pack (and the trigger into `triggers.toml`), runs the checks again and
+   opens a pull request that closes the issue.
+
+The form covers commands that open a link. For anything else, such as a timer-like action or a change to an
+existing rule, open a pull request as below. A command that opens the wrong page can be reported with
+[*A command is wrong*](https://github.com/Hexagon/kvick-rules/issues/new?template=fix.yml).
+
+## A new command or pack, as a pull request
 
 1. Fork kvick-rules and add your rules to the pack they belong in, or a new `packs/<name>.toml` with a `[pack]`
    table (`name`, `description`, `tags`).
