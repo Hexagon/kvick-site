@@ -45,7 +45,7 @@ six.
   anywhere. [On-device AI](/on-device-ai/)
 - **Private by design.** No account, no analytics, no ads. Everything Kvick learns stays on the phone.
   [Privacy](/privacy/)
-- **Free and open source**, with a build for F-Droid that contains no Google code.
+- **Free and open source** (GPL-3.0), with a build for F-Droid that contains no Google code.
 
 ## What you can do with it
 

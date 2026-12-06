@@ -24,3 +24,7 @@ ombryt build --strict       # to _site/, failing on broken links
 `.github/workflows/pages.yml` installs ombryt (`Hexagon/ombryt@v0`), builds the site on pull requests, and builds
 and deploys it to GitHub Pages on pushes to `main`. The custom domain `kvick.56k.guru` is set under Settings →
 Pages, with a DNS record `kvick CNAME hexagon.github.io`.
+
+## License
+
+[MIT](LICENSE). The name "Kvick" and its logo are not covered by the license.
