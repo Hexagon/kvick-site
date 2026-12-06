@@ -57,6 +57,24 @@ Settings → Advanced features → Side key → **Double press** → Open app �
 - **Selected text:** select text in any app and choose *Kvick* in the menu to run it as a command.
 - **Share:** share text or a link to Kvick.
 
+## Kvick's settings
+
+Open them from the ⚙ next to the input box, or from Kvick's icon the first time. Top to bottom:
+
+| Section | What you do there |
+| ------- | ----------------- |
+| **Opening Kvick** | Pick one way in (see above): a button to the assistant settings, *Add the search bar to the home screen*, *Add the Quick Settings tile*, and *Try it*. |
+| **GitHub** | Your user name (so `gh croner` is *your-name/croner*) and the owners to index (so `gh cr p` finds `croner-py`). *Save and refresh index* fetches the list now. |
+| **Your rules** | Your own `rules.toml`: aliases, rules, and defaults such as `wikipedia_lang = "sv"`. *Save* checks it first and shows any error. *Syntax* opens [Rules](/rules/); the default triggers are listed below the editor. |
+| **On-device model** | Whether the phone has Gemini Nano, *Download the model* when it can, and *Use the on-device model* to turn it off. See [On-device AI](/on-device-ai/). |
+| **Privacy** | *Clear history* forgets what Kvick has learned (your rules stay). |
+
+Things you can also do from the input box, without opening the settings:
+
+- `add juicessh as j` adds a shortcut to your rules ([shortcuts](/rules/#shortcuts-from-the-input-box)).
+- *Make a rule for "…"*, when nothing matches, writes a rule with the on-device model, or opens your rules with a
+  draft to fill in.
+
 ## GitHub
 
 In Kvick's settings, enter your GitHub user name, so `gh croner` means *your-name/croner*. Add the owners to index

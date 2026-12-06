@@ -79,15 +79,8 @@ The first word of a default rule is registered in
 meaning for good: it is never removed, moved or given another meaning, so a command that works today works the same
 way in every later version. Changes to the registry need the maintainer's review.
 
-| Trigger | Pack | |
-| ------- | ---- | - |
-| `gh` | github | repositories, `#42`, `pr`, `issues`, `actions`; your own `feed`, `notifications`, `settings`, `pulls`, `issues`, `stars`, `new` |
-| `npm`, `jsr`, `crate`, `mdn` | dev-docs | packages and docs |
-| `t` | everyday | timer |
-| `s` | phone | the phone's settings: `s hotspot`, `s bt`, `s wifi`; `s <app>` for its app info |
-| `map`, `wp`, `yt` | everyday | maps, Wikipedia, YouTube |
-| `sp`, `imdb` | media | search Spotify, IMDb |
-| `ig`, `x` | social | a profile on Instagram or X, in the app if installed |
+The full list, with every example, is on [Default rules](/rules/defaults/). It is generated from kvick-rules, so it
+is always current.
 
 ## Your own triggers win
 

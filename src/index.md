@@ -14,28 +14,30 @@ launcher for Android, like Alfred or Raycast for your phone, without replacing y
 <p class="links"><a href="/download/">Get Kvick</a> <a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
 
 > [!NOTE]
-> The first version is built and being tested; the first release is coming. [Get Kvick](/download/) shows where it
-> will be and how to follow it.
+> Kvick is in beta. [Get Kvick](/download/): the APK is on GitHub, free.
 
-Swipe up from a bottom corner, type a few characters, press enter:
+Swipe up from a bottom corner, type a few characters, press enter. Done before your home screen would have loaded:
 
 <div class="demo">
-<div><kbd>gh croner</kbd><span>github.com/hexagon/croner</span></div>
-<div><kbd>gh croner py</kbd><span>github.com/hexagon/croner-py</span></div>
-<div><kbd>gh h c</kbd><span>the same, once you have used it</span></div>
-<div><kbd>gh croner #42</kbd><span>issue 42 in hexagon/croner</span></div>
-<div><kbd>npm croner</kbd><span>npmjs.com/package/croner</span></div>
-<div><kbd>t 10m</kbd><span>a ten-minute timer</span></div>
+<div><kbd>s hotspot</kbd><span>straight to the hotspot settings</span></div>
+<div><kbd>t 10m</kbd><span>a ten-minute timer, running</span></div>
+<div><kbd>sp daft punk</kbd><span>Daft Punk, in the Spotify app</span></div>
+<div><kbd>x @nasa</kbd><span>NASA on X, in the app if you have it</span></div>
+<div><kbd>w aurora</kbd><span>Aurora on Wikipedia</span></div>
+<div><kbd>gh croner #42</kbd><span>issue 42 in your croner repository</span></div>
+<div><kbd>gh h c</kbd><span>hexagon/croner, once Kvick has learned it</span></div>
+<div><kbd>add juicessh as j</kbd><span>from now on, j opens JuiceSSH</span></div>
 </div>
 
-Opening `github.com/hexagon/croner-py` the usual way takes five or six steps: open the app drawer, find the browser,
-tap the address bar, type the address. With Kvick it is one gesture and twelve characters, and after a few times,
-six.
+Turning on the hotspot the usual way: pull down, find the tile, long-press, wait for settings. Opening a GitHub
+issue: open the browser, tap the address bar, type, scroll. With Kvick each is one gesture and a few characters, and
+it learns your shorthand, so next time it is even fewer.
 
 ## Why Kvick
 
 - **One gesture away.** Make Kvick your phone's digital assistant, and a swipe from a bottom corner opens it with
-  the keyboard up. A Quick Settings tile, the text selection menu and the share menu work too. Your launcher stays.
+  the keyboard up. A home screen search bar, the Samsung side key, a Quick Settings tile, the text selection menu and the share
+  menu work too. Your launcher stays.
 - **It learns your shorthand.** Results are ranked by how often and how recently you chose them, and by what you typed
   before: after `gh hexagon croner` once, `gh h c` is enough.
 - **Rules you own.** Every command is a rule in a plain `rules.toml` you can read, edit and keep in git. Add your
@@ -56,14 +58,16 @@ six.
 | `s hotspot`, `s bt`, `s juicessh` | open the phone's settings, or an app's info |
 | `npm croner`, `jsr hexagon croner`, `crate ombryt`, `mdn array flat` | look up packages and docs |
 | `t 10m`, `t 1h30` | start a timer |
-| `map ica maxi`, `wp typesetting`, `yt kotlin compose` | search maps, Wikipedia, YouTube |
+| `map ica maxi`, `w typesetting`, `yt kotlin compose` | search maps, Wikipedia, YouTube |
+| `jsr`, `x`, `yt`, `gh` | a trigger alone opens the site |
 | `sp daft punk`, `imdb dune` | search Spotify, IMDb |
 | `ig natgeo`, `x @nasa` | open a profile, in the Instagram or X app if you have it |
 | `juice` | open an installed app by its name |
 | `add juicessh as j` | make `j` open JuiceSSH from now on |
 | anything else | search the web, or make a rule for it |
 
-More rule packs come from the community in [kvick-rules](https://github.com/Hexagon/kvick-rules).
+Every default command, with examples: [Default rules](/rules/defaults/). More rule packs come from the community in
+[kvick-rules](https://github.com/Hexagon/kvick-rules).
 
 ## Questions
 
