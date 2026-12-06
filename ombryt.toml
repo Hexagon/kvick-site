@@ -1,0 +1,15 @@
+# kvick.56k.guru: markdown in src/ on ombryt's built-in docs theme (https://ombryt.56k.guru).
+# Build with `ombryt build --strict`; .github/workflows/pages.yml does that and deploys main to GitHub Pages.
+
+[site]
+url = "https://kvick.56k.guru"
+title = "Kvick"
+description = "Launch anything on Android with a gesture and a few keystrokes. Local, and it learns from you."
+language = "en"
+author = { name = "Hexagon", url = "https://github.com/Hexagon" }
+
+[build]
+src = "src"
+out = "_site"
+theme = "docs"
+strict_links = true

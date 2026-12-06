@@ -1,0 +1,19 @@
+# Data for every page. Pages are placed in the sidebar by their front matter: title, nav_order, and parent (the title
+# of the page they are under). nav_title is a shorter label for the sidebar and the previous/next links.
+hide_title: true    # every page starts with its own "# Heading"
+top_links:
+  - title: How it works
+    url: /how-it-works/
+  - title: Rules
+    url: /rules/
+  - title: Roadmap
+    url: /roadmap/
+  - title: GitHub
+    url: https://github.com/Hexagon/kvick
+nav_links:
+  - title: kvick (app)
+    url: https://github.com/Hexagon/kvick
+  - title: kvick-rules (rule packs)
+    url: https://github.com/Hexagon/kvick-rules
+  - title: kvick-site (this site)
+    url: https://github.com/Hexagon/kvick-site

@@ -1,0 +1,22 @@
+/* Additions to ombryt's docs theme: Kvick's accent color, the intro and the command demo. */
+:root { --accent: #0f766e; }
+@media (prefers-color-scheme: dark) { :root { --accent: #5eead4; } }
+
+.lead { font-size: 1.2rem; color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.links a { border: 1px solid var(--line); border-radius: 6px; padding: 0.3rem 0.75rem; text-decoration: none; }
+
+blockquote { margin: 1.2rem 0; padding: 0.6rem 1rem; border-left: 4px solid var(--line); background: color-mix(in srgb, var(--line) 35%, transparent); border-radius: 0 6px 6px 0; }
+blockquote > :first-child { margin-top: 0; }
+blockquote > :last-child { margin-bottom: 0; }
+.markdown-alert-note { border-left-color: var(--accent); }
+.markdown-alert-note::before { display: block; font-weight: 600; margin-bottom: 0.2rem; content: "Note"; color: var(--accent); }
+
+/* A command typed into Kvick and where it goes. */
+.demo { font-family: var(--mono); background: var(--code-bg); border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem 1.1rem; margin: 1.2rem 0; }
+.demo div { display: grid; grid-template-columns: 17ch 1fr; gap: 1rem; padding: 0.15rem 0; }
+.demo kbd { font: inherit; color: var(--fg); }
+.demo kbd::before { content: "> "; color: var(--accent); }
+.demo span { color: var(--muted); overflow-wrap: anywhere; }
+.demo span::before { content: "→ "; color: var(--accent); }
+@media (max-width: 30rem) { .demo div { grid-template-columns: 1fr; gap: 0; } .demo span { padding-left: 2ch; } }

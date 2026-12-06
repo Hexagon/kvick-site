@@ -1,169 +1,42 @@
-# Webbplatsplan (byggd med ombryt)
+# Webbplatsplan
 
-[ombryt](https://github.com/hexagon/ombryt) är en statisk sajtgenerator i en
-enda binär, skriven i Rust. Den tar Markdown och Jinja-mallar (MiniJinja)
-och har inbyggt docs-tema, sökindex, länkkontroll och flöden. Den har också
-ett återanvändbart GitHub-arbetsflöde som publicerar till Pages.
-Kvicks sajt blir därmed ett exempel på hur ombryt används ("dogfooding").
+Sajten byggs med [ombryt](https://github.com/Hexagon/ombryt) och dess `docs`-tema, efter samma mönster som
+[croner-site](https://github.com/Hexagon/croner-site): Markdown i `src/`, allt committat, och den byggs från det här
+repot ensamt. Adressen är **kvick.56k.guru**.
 
-## Mål
+## Steg 1 – nu: kvick.56k.guru med planen (klar i första versionen)
 
-1. Förklara Kvick på 5 sekunder.
-2. Låta besökaren **prova regelmotorn i webbläsaren** (playground).
-3. Leda till nedladdning via Obtainium, IzzyOnDroid, F-Droid eller Play.
-4. Vara hem för dokumentationen och regelgalleriet.
+- [x] `ombryt.toml`, `src/_data.yaml`, `head.html`, `footer.html`, `assets/kvick.css`, favicon, 404, robots.txt
+- [x] Sidor: Overview, How it works, Rules, Roadmap
+- [x] `.github/workflows/pages.yml`, samma som i croner-site
+- [ ] GitHub: Settings → Pages → Source "GitHub Actions", custom domain `kvick.56k.guru`, Enforce HTTPS
+- [ ] DNS: `kvick CNAME hexagon.github.io`
+- [ ] Delningsbild (`[metas] image`, 1200×630) och `apple-touch-icon`, som i croner-site
 
-## Struktur i repot
+## Steg 2 – när Android-appen finns (Fas 2 i kvick/ROADMAP.md)
 
-Sajten ligger i roten av det här repot (`Hexagon/kvick-site`):
+- **Download**-sida med GitHub Releases, Obtainium och IzzyOnDroid, och senare Play och F-Droid
+- **Guide**-sidor: sätta Kvick som assistent (Pixel, Samsung med flera), snabbinställningsruta, widget
+- **Privacy**-sida, som Play kräver
+- Releasenoteringar som daterade sidor (`2027-01-15_v0-1.md`) med `[[feeds]]` (Atom/RSS)
 
-```text
-kvick-site/
-├── ombryt.toml               [build] theme = "docs"
-└── src/
-    ├── _data.yaml            top_links (GitHub, Download), nav_links (Changelog)
-    ├── _includes/
-    │   ├── head.html         tema-script, og-bild
-    │   └── landing.html      egen layout för startsidan (ärver base.html)
-    ├── theme/docs.css        override: Kvick-färger + monospace-accent
-    ├── index.jinja           landningssida (hero + demo + nedladdning), hide_title
-    ├── try/index.md          playground, laddar /play/kvick-core.js
-    ├── play/                 kvick-core.js + .wasm (genereras i CI, se nedan)
-    ├── guide/                kom igång, ingångar (assistent/tile/widget), Samsung-tips
-    ├── rules/                regelsyntax + galleri, genereras från Hexagon/kvick-rules/packs
-    ├── privacy.md            integritetspolicy (krävs av Play)
-    └── 404.md
-```
+## Steg 3 – regelgalleri och playground
 
-`ombryt.toml`:
+- **Regelgalleri:** en sida per paket i kvick-rules med taggsidor. Sidorna genereras av ett skript
+  (`scripts/rules.sh`, TOML → Markdown) och committas, så att bygget fortfarande bara läser det här repot. Det
+  motsvarar `scripts/upstream.sh` i croner-site.
+- **Playground (`/try`):** `core` från kvick byggd till JS/Wasm och committad i `src/play/` vid varje
+  kvick-release, med redigerbar `rules.toml`, ett inmatningsfält och träfflista. Samma motor som appen.
+- QR-kod "Skicka till telefonen" med `kvick://import?rules=…`
 
-```toml
-[site]
-url = "https://kvick.56k.guru"
-title = "Kvick"
-description = "Snabbstarta allt på Android med några tecken. Lokalt, lärande."
-language = "en"
-author = { name = "Hexagon", url = "https://hexagon.56k.guru" }
+## Sånt som kan föreslås uppströms i ombryt
 
-[build]
-src = "src"
-out = "_site"
-theme = "docs"
-strict_links = true
+- En startsidelayout (hero) i docs-temat
+- Notis-/varningsstil för `> [!NOTE]` i temat. Både croner-site och kvick-site har egen CSS för det.
+- `llms.txt` (redan i ombryts ROADMAP för 0.3.0)
 
-[[feeds]]
-query = "release"            # releaseposter → RSS/Atom, så att Obtainium-användare kan följa
-atom = "/feed.atom"
-```
+## Att tänka på
 
-## Varför ombryt passar
-
-| Behov | ombryt |
-|---|---|
-| Dokumentation med navigering, sök och mörkt/ljust läge | Det inbyggda `docs`-temat ger allt detta |
-| Regelgalleri med kategorier | Taxonomisidor per tagg (`tags: [github, dev]`) |
-| Release-nyheter | Daterade filer (`2027-01-15_v0-2.md`) och flöden |
-| Inga trasiga länkar mellan dokumentation och regler | `strict_links`, som kontrollerar länkarna vid varje bygge |
-| Playground (JS + Wasm) | Statiska filer kopieras rakt av, och JS kan inlineas |
-| Delning | Open Graph- och Twitter-taggar genereras automatiskt |
-
-## Publicering
-
-Publiceringen använder ombryts återanvändbara arbetsflöde, men först måste
-`core` från [Hexagon/kvick](https://github.com/Hexagon/kvick) byggas till JS/Wasm
-och regelpaketen hämtas från [Hexagon/kvick-rules](https://github.com/Hexagon/kvick-rules). Därför används **ett eget arbetsflöde** med
-`Hexagon/ombryt`-actionen i stället för `docs.yml@v0`:
-
-```yaml
-name: site
-on:
-  push: { branches: [main] }
-  repository_dispatch: { types: [kvick-release, rules-updated] }   # skickas från de andra repona
-  pull_request:
-  workflow_dispatch:
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: { repository: Hexagon/kvick, path: _kvick }
-      - uses: actions/checkout@v4
-        with: { repository: Hexagon/kvick-rules, path: _rules }
-      - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: 21 }
-      - run: cd _kvick && ./gradlew :core:jsBrowserProductionWebpack
-      - run: mkdir -p src/play && cp _kvick/core/build/dist/js/productionExecutable/* src/play/
-      - run: scripts/rules-to-pages.sh _rules/packs src/rules   # TOML → en .md per paket
-      - uses: Hexagon/ombryt@v0
-        with: { version: 0.1.2 }          # pinna före 1.0
-      - run: ombryt build --strict
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: _site }
-  deploy:
-    if: github.ref == 'refs/heads/main'
-    needs: build
-    runs-on: ubuntu-latest
-    permissions: { pages: write, id-token: write }
-    environment: github-pages
-    steps:
-      - uses: actions/deploy-pages@v4
-```
-
-**Tänk på (från ombryts ROADMAP):** Sajter som ligger under en sökväg,
-som `hexagon.github.io/kvick`, fungerar inte i 0.1.x. Docs-temat skriver då
-rotlänkar utan `| url`. Använd därför **en egen domän i roten**, till
-exempel `kvick.56k.guru` med en CNAME-post till `hexagon.github.io`. Det
-följer samma mönster som `ombryt.56k.guru`.
-
-## Startsidan
-
-`index.jinja` använder en egen layout som ärver `base.html`, så att
-sidhuvud, sök och temaväxlare blir desamma som i dokumentationen:
-
-```text
-┌──────────────────────────────────────────────────────────┐
-│  > gh croner py█                                         │
-│    → github.com/hexagon/croner-py                        │
-│                                                          │
-│  En gest. Några tecken. Rätt sak händer.                 │
-│  Lokalt på din Android. Lär sig av dig.                  │
-│                                                          │
-│  [ Obtainium ] [ IzzyOnDroid ] [ Play ]   [ Prova → ]    │
-└──────────────────────────────────────────────────────────┘
-  Tre kolumner: 1 gest · Regler du äger (rules.toml) · Lokal AI
-  Telefonmockup (SVG) med animerad inmatningsruta
-```
-
-- Animationen är ren CSS eller några rader JS, utan ramverk.
-- Utseendet bygger på `theme/docs.css` plus en accentfärg och
-  monospace-typsnitt i inmatningsfälten, så att Kvicks kommandokänsla syns.
-
-## Playground (`/try`)
-
-- Vänster: en redigerbar `rules.toml` med exempelreglerna förifyllda.
-- Höger: ett inmatningsfält som visar träfflistan live, med rankning och den URL som skulle öppnas.
-- Allt körs i webbläsaren via `kvick-core` (Kotlin Multiplatform → JS/Wasm),
-  alltså **samma motor som appen**. Det finns inget repo-index online, så
-  `gh` använder i stället en exempellista med hexagon-repon som
-  genereras vid bygget.
-- Knappen "Skicka till telefonen" visar en QR-kod med `kvick://import?rules=…`.
-
-## Bidrag tillbaka till ombryt
-
-Arbetet med sajten ger naturliga förbättringar att skicka uppströms:
-
-- en `landing`-layout eller hero-mall i docs-temat (många projekt behöver en),
-- en mall för release-poster och flöden till docs-temat,
-- `llms.txt` (står redan i ombryts ROADMAP för 0.3.0). Det är användbart för
-  att AI-assistenter ska kunna läsa Kvicks regelsyntax.
-
-## Tidpunkt
-
-Sajten byggs **efter** att Android-appen har en första release (Fas 4 i
-[kvick/ROADMAP.md](https://github.com/Hexagon/kvick/blob/main/ROADMAP.md)).
-Fram till dess räcker den här planen. Om något behövs tidigare, ta en enkel
-landningssida med en nedladdningslänk.
-
-> Obs: `_kvick` och `_rules` börjar med `_`, så ombryt kopierar dem inte till
-> utdata. Lägg dem ändå i `build.ignore` om de hamnar under `src/`.
+- ombryt 0.1.x klarar inte sajter under en sökväg (`hexagon.github.io/kvick-site`). Den egna domänen i roten
+  undviker problemet.
+- Pinna ombryt-versionen (`version: 0.1.2`) om ett bygge inte får ändras av en ny 0.x-version.
