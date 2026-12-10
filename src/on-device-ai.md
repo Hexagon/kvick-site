@@ -1,14 +1,14 @@
 ---
 title: "Edge AI in Kvick: optional, on the phone, nothing sent"
 nav_title: "Edge AI"
-description: "Kvick works without AI. On phones with Gemini Nano, an optional on-device model settles close calls and turns plain words into shortcuts. Nothing is sent."
+description: "Kvick works without AI. On phones with Gemini Nano, an optional on-device model settles close calls and turns plain words into commands. Nothing is sent."
 nav_order: 5
 ---
 
 # Edge AI on your phone
 
 Kvick is built to work without AI: your rules, aliases and what it has learned decide every result. The model is an
-optional helper for two things the rules cannot settle on their own, and it runs **on your phone**, not in a data
+optional helper for a few things the rules cannot settle on their own, and it runs **on your phone**, not in a data
 center: Gemini Nano, through Android's AICore. Your words never leave the device, it works offline and in flight mode,
 it answers in a moment, and there is no account and no usage limit.
 
@@ -18,10 +18,10 @@ it answers in a moment, and there is no account and no usage limit.
 | What is sent | Nothing | Everything you type |
 | Offline | Works | Does not |
 | Account, quota | None | Usually both |
-| What it may do | Pick among Kvick's own results, or propose a shortcut or rule that Kvick checks and you confirm | Whatever it answers |
+| What it may do | Pick among Kvick's own results, or propose a command, shortcut or rule that Kvick checks and you confirm | Whatever it answers |
 
 The rules always decide what can happen. On phones that have the model (Pixel 9 and later, Galaxy S25 and S26, and
-others), Kvick uses it in exactly two places.
+others), Kvick uses it in exactly three places, and only after you press enter.
 
 ## 1. Picking among close results
 
@@ -33,7 +33,19 @@ best result runs, as without a model.
 It is not asked when the best result is an exact alias, or when you chose that result for the same command before.
 And because Kvick learns from what you choose, the same command is rarely uncertain twice.
 
-## 2. Making a shortcut or rule from your words
+## 2. Plain words to a command
+
+Type what you want in your own words, such as `wake me at half six` or `timer ten minutes`. No rule understands it, so
+only the web search matches. When you press enter, Kvick first asks the model which of your commands you mean. It
+sees your words and a short list of your commands, one example each (about 400 tokens, so it answers quickly), and
+answers with one command, or "no".
+
+Kvick only takes the answer if it is one of your commands and gives a real result. The command goes in the box
+(`a 6:30`) with its result in the list, and enter runs it, so you see what the model meant and learn the command.
+Kvick then remembers your words for that result: next time they find it at once, without the model. If the model has
+no command, enter searches the web as it always did.
+
+## 3. Making a shortcut or rule from your words
 
 When nothing matches what you typed, Kvick offers *Make a rule for "…"*.
 
