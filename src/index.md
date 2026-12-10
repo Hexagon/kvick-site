@@ -12,7 +12,9 @@ nav_order: 0
 launcher for Android, like Alfred or Raycast for your phone: open apps, settings, alarms, timers and websites from
 the keyboard. It learns your shorthand, and the commands are rules you own.</p>
 
-<p class="links"><a href="/download/">Get Kvick</a> <a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
+<p class="get"><a class="get-main" href="https://github.com/Hexagon/kvick/releases" data-release><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.64.64 0 0 0-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67a.64.64 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg><span><b>Download for Android</b><small>APK, Android 10+</small></span></a> <a class="get-main" href="https://github.com/Hexagon/kvick/releases" data-release><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h9.5v9.5H2zM12.5 2H22v9.5h-9.5zM2 12.5h9.5V22H2zM12.5 12.5H22V22h-9.5z"/></svg><span><b>Download for Windows</b><small>MSI or zip, preview</small></span></a> <a class="get-help" href="/download/">How to install</a></p>
+
+<p class="links"><a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
 
 > [!NOTE]
 > Kvick is in beta. [Get Kvick](/download/): the APK is on GitHub, free.

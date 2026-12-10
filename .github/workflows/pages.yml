@@ -54,6 +54,17 @@ jobs:
       - name: Build
         run: ombryt build --strict
 
+      # The download buttons on the home page link to the newest release. The betas are pre-releases, which
+      # GitHub's /releases/latest skips, so the link is set here, and on the daily build.
+      - name: Link the download buttons to the newest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh api "repos/Hexagon/kvick/releases?per_page=1" --jq '.[0].tag_name')
+          if [ -n "$tag" ]; then
+            sed -i "s#href=\"https://github.com/Hexagon/kvick/releases\" data-release#href=\"https://github.com/Hexagon/kvick/releases/tag/$tag\" data-release#g" _site/index.html
+          fi
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
