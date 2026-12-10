@@ -37,7 +37,9 @@ For `gh`, Kvick keeps an index of the public repositories of the GitHub owners y
 your own GitHub user), refreshed once a day. Each word you type is matched as the start of a part of the name
 (`cr p` → `croner-py`), or of the owner and the name (`h s` → `hexagon/spotweb`). Among repositories that match as
 well, the ones you open most come first. Without an index, `gh croner` becomes *your-name*/croner, and `owner/name` typed in full is
-taken as it is.
+taken as it is. A space works instead of the `/`: `gh cross-org image` gives cross-org/image and `gh denoland deno`
+gives denoland/deno. Every way of splitting the words is in the list; an owner you index comes first, as does a
+first word with a `-` or one that contains the name.
 
 ## Opening it
 
