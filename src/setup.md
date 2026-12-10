@@ -84,9 +84,10 @@ Things you can also do from the input box, without opening the settings:
 
 ## GitHub
 
-In Kvick's settings, under *Rule packs → github*, enter your GitHub user name, so `gh croner` means *your-name/croner*. Add the owners to index
-(yourself, organizations you work in): Kvick then fetches their public repositories from the GitHub API once a day,
-and `gh cr p` finds `croner-py`. Nothing but the owner names is sent.
+In Kvick's settings, under *Rule packs → github*, enter your GitHub user name, so `gh croner` means *your-name/croner*. Kvick then fetches
+your public repositories from the GitHub API once a day, and `gh cr p` finds `croner-py`. To index other owners too
+(organizations you work in), list them all, yourself included, under *Owners to index*. Nothing but the owner names
+is sent.
 
 ## Windows
 

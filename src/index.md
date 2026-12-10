@@ -27,7 +27,9 @@ Swipe up from a bottom corner, type a few characters, press enter. Done before y
 <div><kbd>x @nasa</kbd><span>NASA on X, in the app if you have it</span></div>
 <div><kbd>w aurora</kbd><span>Aurora on Wikipedia</span></div>
 <div><kbd>gh croner #42</kbd><span>issue 42 in your croner repository</span></div>
-<div><kbd>gh h c</kbd><span>hexagon/croner, once Kvick has learned it</span></div>
+<div><kbd>gh h c</kbd><span>hexagon/croner, the one you use most first</span></div>
+<div><kbd>72f c</kbd><span>22.2 °C, right in the list; enter copies it</span></div>
+<div><kbd>15% of 80</kbd><span>12, without opening a calculator</span></div>
 <div><kbd>add juicessh as j</kbd><span>from now on, j opens JuiceSSH</span></div>
 </div>
 
@@ -94,8 +96,8 @@ a few letters open an app, a settings page or a search. [How Kvick compares](/al
 **Is Kvick a launcher replacement?** No. It is a small input box that opens over whatever you are doing, and closes
 when it has done its job. Keep the home screen you have.
 
-**Does it need the internet?** No. Only the optional GitHub repository index is fetched from GitHub, for the owners
-you list.
+**Does it need the internet?** No. Only the optional GitHub repository index is fetched from GitHub, for your
+GitHub user and the owners you list.
 
 **Which phones?** Android 10 and later. The edge AI needs a phone with Gemini Nano (for example Pixel 9 and later,
 Galaxy S25 and S26); everything else works on all phones.
