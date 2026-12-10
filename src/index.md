@@ -43,7 +43,7 @@ it learns your shorthand, so next time it is even fewer.
   the keyboard up. A home screen search bar, the Samsung side key, a Quick Settings tile, the text selection menu and the share
   menu work too. Your launcher stays.
 - **It learns your shorthand.** Results are ranked by how often and how recently you chose them, and by what you typed
-  before: after `gh hexagon croner` once, `gh h c` is enough.
+  before: after `gh hexagon croner` once, `gh h c` or `g h c` is enough.
 - **Rules you own.** Every command is a rule in a plain `rules.toml` you can read, edit and keep in git. Add your
   own triggers; on your phone, yours win. [Rules](/rules/)
 - **Private by design.** No account, no analytics, no ads. Everything Kvick learns stays on the phone.
