@@ -15,7 +15,10 @@ As you type, Kvick looks in four places and ranks what it finds, in a few millis
    more specific rule wins, so `gh croner #42` is the issue, not a repository called `croner-#42`.
 3. **History**: what you ran before, found again from what you typed then, word by word: after `gh hexagon croner`,
    `gh h c` finds it.
-4. **The web**: a web search is always the last result.
+4. **Answers**: arithmetic and units are worked out right in the list: `23*1.25`, `15% of 80`, `200 + 10%`, `72f c`,
+   `5 km to mi`, `100 kmh mph`. A number with a unit alone (`38 c`) shows its usual counterpart. Enter copies the
+   answer. No currencies: their rates would need the internet.
+5. **The web**: a web search is always the last result.
 
 Enter runs the first result. The list is ordered with the best result nearest the input, where your thumb is.
 
@@ -30,9 +33,10 @@ it.
 
 ## Finding the right repository
 
-For `gh`, Kvick keeps an index of the public repositories of the GitHub owners you choose, refreshed once a day.
-Each word you type is matched as the start of a part of the name (`cr p` → `croner-py`), or of the owner and the name
-(`h c` → `hexagon/croner`). Without an index, `gh croner` becomes *your-name*/croner, and `owner/name` typed in full is
+For `gh`, Kvick keeps an index of the public repositories of the GitHub owners you choose (or, with none chosen, of
+your own GitHub user), refreshed once a day. Each word you type is matched as the start of a part of the name
+(`cr p` → `croner-py`), or of the owner and the name (`h s` → `hexagon/spotweb`). Among repositories that match as
+well, the ones you open most come first. Without an index, `gh croner` becomes *your-name*/croner, and `owner/name` typed in full is
 taken as it is.
 
 ## Opening it
