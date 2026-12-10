@@ -8,13 +8,13 @@ nav_order: 3
 
 ## From keystrokes to a result
 
-As you type, Kvick looks in four places and ranks what it finds, in a few milliseconds:
+As you type, Kvick looks in five places and ranks what it finds, in a few milliseconds:
 
 1. **Aliases**: one word to one link, such as `cr` → `github.com/hexagon/croner`.
 2. **Rules**: the first word picks the rule (`gh`), the rest fills it in: `gh croner py` → `hexagon/croner-py`. The
    more specific rule wins, so `gh croner #42` is the issue, not a repository called `croner-#42`.
 3. **History**: what you ran before, found again from what you typed then, word by word: after `gh hexagon croner`,
-   `gh h c` finds it.
+   `gh h c` finds it, and so does `g h c`. The closest match comes first, then the one you use most.
 4. **Answers**: arithmetic and units are worked out right in the list: `23*1.25`, `15% of 80`, `200 + 10%`, `72f c`,
    `5 km to mi`, `100 kmh mph`. A number with a unit alone (`38 c`) shows its usual counterpart. Enter copies the
    answer. No currencies: their rates would need the internet.

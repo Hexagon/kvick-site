@@ -12,7 +12,9 @@ nav_order: 0
 launcher for Android, like Alfred or Raycast for your phone: open apps, settings, alarms, timers and websites from
 the keyboard. It learns your shorthand, and the commands are rules you own.</p>
 
-<p class="links"><a href="/download/">Get Kvick</a> <a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
+<p class="get"><a class="get-main" href="https://github.com/Hexagon/kvick/releases" data-release><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.64.64 0 0 0-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67a.64.64 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg><span><b>Download for Android</b><small>APK, Android 10+</small></span></a> <a class="get-main" href="https://github.com/Hexagon/kvick/releases" data-release><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h9.5v9.5H2zM12.5 2H22v9.5h-9.5zM2 12.5h9.5V22H2zM12.5 12.5H22V22h-9.5z"/></svg><span><b>Download for Windows</b><small>MSI or zip, preview</small></span></a> <a class="get-help" href="/download/">How to install</a></p>
+
+<p class="links"><a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
 
 > [!NOTE]
 > Kvick is in beta. [Get Kvick](/download/): the APK is on GitHub, free.
@@ -37,13 +39,26 @@ Turning on the hotspot the usual way: pull down, find the tile, long-press, wait
 issue: open the browser, tap the address bar, type, scroll. With Kvick each is one gesture and a few characters, and
 it learns your shorthand, so next time it is even fewer.
 
+## Open it your way
+
+Kvick is never more than a gesture away. Pick one or several; [Setup](/setup/) shows how.
+
+<div class="ways">
+<a href="/setup/#1-the-assistant-gesture"><b>Assistant gesture</b><span>Swipe up from a bottom corner, or hold the home button. Kvick opens with the keyboard up.</span></a>
+<a href="/setup/#2-a-search-bar-on-the-home-screen"><b>Home screen search bar</b><span>A widget on the home screen. Tap it and type.</span></a>
+<a href="/setup/#3-the-side-key-samsung"><b>Side key (Samsung)</b><span>Double press or hold the side key.</span></a>
+<a href="/setup/#extras"><b>Quick Settings tile</b><span>Pull down and tap Kvick, from any app.</span></a>
+<a href="/setup/#extras"><b>Selected text and share</b><span>Select text or share a link to run it as a command.</span></a>
+<a href="/setup/#windows"><b>Windows: Ctrl+Alt+K</b><span>From anywhere on the PC. The shortcut can be changed.</span></a>
+</div>
+
 ## Why Kvick
 
 - **One gesture away.** Make Kvick your phone's digital assistant, and a swipe from a bottom corner opens it with
   the keyboard up. A home screen search bar, the Samsung side key, a Quick Settings tile, the text selection menu and the share
   menu work too. Your launcher stays.
 - **It learns your shorthand.** Results are ranked by how often and how recently you chose them, and by what you typed
-  before: after `gh hexagon croner` once, `gh h c` is enough.
+  before: after `gh hexagon croner` once, `gh h c` or `g h c` is enough.
 - **Rules you own.** Every command is a rule in a plain `rules.toml` you can read, edit and keep in git. Add your
   own triggers; on your phone, yours win. [Rules](/rules/)
 - **Private by design.** No account, no analytics, no ads. Everything Kvick learns stays on the phone.

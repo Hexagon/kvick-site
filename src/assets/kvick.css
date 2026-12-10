@@ -12,6 +12,23 @@ blockquote > :last-child { margin-bottom: 0; }
 .markdown-alert-note { border-left-color: var(--accent); }
 .markdown-alert-note::before { display: block; font-weight: 600; margin-bottom: 0.2rem; content: "Note"; color: var(--accent); }
 
+/* Download buttons at the top of the home page, to the latest release. */
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.8rem; margin: 1.4rem 0; }
+.get-main { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.55rem 1rem; border-radius: 8px; background: var(--accent); color: var(--bg); text-decoration: none; line-height: 1.2; }
+.get-main:hover { filter: brightness(1.1); }
+.get-main svg { width: 1.6rem; height: 1.6rem; fill: currentColor; flex: none; }
+.get-main span { display: flex; flex-direction: column; }
+.get-main small { font-size: 0.8rem; opacity: 0.85; }
+.get-help { font-size: 0.95rem; }
+@media (max-width: 30rem) { .get-main { flex: 1 1 100%; } }
+
+/* Ways to open Kvick, as cards linking to Setup. */
+.ways { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 0.7rem; margin: 1.2rem 0; }
+.ways a { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.8rem 1rem; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; color: var(--fg); }
+.ways a:hover { border-color: var(--accent); }
+.ways b { color: var(--accent); }
+.ways span { color: var(--muted); font-size: 0.92rem; line-height: 1.4; }
+
 /* A command typed into Kvick and where it goes. */
 .demo { font-family: var(--mono); background: var(--code-bg); border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem 1.1rem; margin: 1.2rem 0; }
 .demo div { display: grid; grid-template-columns: 25ch 1fr; gap: 1rem; padding: 0.15rem 0; }

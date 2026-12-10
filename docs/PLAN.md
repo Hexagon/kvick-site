@@ -13,6 +13,8 @@ repot ensamt. Adressen är **kvick.56k.guru**.
 - [x] Delningsbild (`[metas] image`, 1200×630) och `apple-touch-icon`
 - [x] SEO: `description` per sida, `home_title`, JSON-LD, FAQ på startsidan
 - [x] Sidor: Get Kvick, Setup, On-device AI, Privacy
+- [x] Nedladdningsknappar för Android och Windows överst på startsidan, till senaste releasen (länken sätts i
+  `pages.yml`, eftersom betorna är prereleases)
 
 ## Steg 2 – när Android-appen finns (Fas 2 i kvick/ROADMAP.md)
 
