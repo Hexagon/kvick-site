@@ -68,7 +68,7 @@ to set one up. Each row opens a page:
 | ---- | ----------------- |
 | **Opening Kvick** | Pick one way in (see above): a button to the assistant settings, *Add the search bar to the home screen*, *Add the Quick Settings tile*, and *Try it*. |
 | **Rule packs** | Every pack of default commands, with a page each: its settings, its commands, and a switch to turn it off. GitHub's user name and index are under *github*, the Wikipedia language under *everyday*. |
-| **Your rules** | Your own `rules.toml`: aliases, rules, and defaults such as `wikipedia_lang = "sv"`. *Save* checks it first and shows any error. *Syntax* opens [Rules](/rules/). |
+| **Your rules** | Your shortcuts and commands as lists, with search. Tap one to change or delete it in a form, or add a new one. A command's form has the trigger, the words after it, what it does (a link, a timer, an alarm or a settings page) and commands to try it with: each shows its result as you type, and *Save* works only when they match. *Default commands* lists the packs' triggers; *Take over* copies one to your rules so you can change it. *Advanced* is the `rules.toml` itself, for defaults such as `wikipedia_lang = "sv"` and anything the forms do not cover. The forms keep the file's comments and order. |
 | **On-device model** | Whether the phone has Gemini Nano and why not, *Download the model* with its progress, and *Use the on-device model* to turn it off. See [Edge AI](/on-device-ai/). |
 | **Privacy** | *Clear history* forgets what Kvick has learned (your rules stay). |
 | **About** | The version, what's new, and where to report a problem. |

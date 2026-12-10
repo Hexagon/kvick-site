@@ -8,7 +8,7 @@ nav_order: 4
 
 Everything Kvick can do is a rule. The default rules come from
 [kvick-rules](https://github.com/Hexagon/kvick-rules); your own live in a `rules.toml` on your phone, which you edit
-in Kvick's settings.
+in Kvick's settings: one shortcut or command at a time in a form, or the whole file under *Advanced*.
 
 ```toml
 # Aliases: one word, one link or app
