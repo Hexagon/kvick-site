@@ -39,6 +39,19 @@ Turning on the hotspot the usual way: pull down, find the tile, long-press, wait
 issue: open the browser, tap the address bar, type, scroll. With Kvick each is one gesture and a few characters, and
 it learns your shorthand, so next time it is even fewer.
 
+## Open it your way
+
+Kvick is never more than a gesture away. Pick one or several; [Setup](/setup/) shows how.
+
+<div class="ways">
+<a href="/setup/#1-the-assistant-gesture"><b>Assistant gesture</b><span>Swipe up from a bottom corner, or hold the home button. Kvick opens with the keyboard up.</span></a>
+<a href="/setup/#2-a-search-bar-on-the-home-screen"><b>Home screen search bar</b><span>A widget on the home screen. Tap it and type.</span></a>
+<a href="/setup/#3-the-side-key-samsung"><b>Side key (Samsung)</b><span>Double press or hold the side key.</span></a>
+<a href="/setup/#extras"><b>Quick Settings tile</b><span>Pull down and tap Kvick, from any app.</span></a>
+<a href="/setup/#extras"><b>Selected text and share</b><span>Select text or share a link to run it as a command.</span></a>
+<a href="/setup/#windows"><b>Windows: Ctrl+Alt+K</b><span>From anywhere on the PC. The shortcut can be changed.</span></a>
+</div>
+
 ## Why Kvick
 
 - **One gesture away.** Make Kvick your phone's digital assistant, and a swipe from a bottom corner opens it with
