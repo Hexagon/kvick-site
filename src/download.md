@@ -7,7 +7,7 @@ nav_order: 1
 # Get Kvick
 
 > [!NOTE]
-> Kvick is in **beta**. Right now you install it from GitHub. Play, IzzyOnDroid and F-Droid come later.
+> Kvick is in **beta**. Right now you install it from GitHub. Play and F-Droid come later.
 
 ## Install the APK from GitHub
 
@@ -39,8 +39,11 @@ With the Android SDK: `apksigner verify --print-certs kvick-<version>.apk`. In
 
 [Obtainium](https://github.com/ImranR98/Obtainium) installs and updates apps straight from GitHub Releases.
 
+**[Add Kvick to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Hexagon/kvick)**
+(open on the phone, with Obtainium installed), or by hand:
+
 1. Install Obtainium, tap **Add app** and paste `https://github.com/Hexagon/kvick`.
-2. Turn on **Include prereleases**: the betas are marked as pre-releases.
+2. For the betas too, turn on **Include prereleases**. Releases from 0.1.0 are regular releases.
 3. To get the foss build, set the APK filter to `foss`. Otherwise leave it empty, and pick the file without `foss`
    when asked.
 
@@ -63,7 +66,6 @@ new MSI over the old one, or replace the folder. [Setup on Windows](/setup/#wind
 
 | Where | Status |
 | ----- | ------ |
-| IzzyOnDroid | After the beta. The foss build, in Neo Store, Droid-ify or F-Droid with the IzzyOnDroid repository. |
 | Google Play | After a closed test. Want to test it? Open an issue on [GitHub](https://github.com/Hexagon/kvick/issues). |
 | F-Droid | Later. Built by F-Droid from the source code. |
 | winget, code-signed Windows build | After the Windows preview has been tested. |

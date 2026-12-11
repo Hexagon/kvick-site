@@ -82,7 +82,7 @@ only runs after enter, or when you ask for a rule.
 | Build | Model |
 | ----- | ----- |
 | Google Play and GitHub | Gemini Nano through Google's ML Kit, on phones that have it (for example Pixel 9 and later, recent Galaxy phones). It runs on the phone; your commands are not sent anywhere. ML Kit may send Google anonymous metrics about its own use. |
-| F-Droid and IzzyOnDroid | No model yet; a small open model you download yourself is planned. |
+| F-Droid | No model yet; a small open model you download yourself is planned. |
 
 The [Windows preview](/download/) has no model yet; Windows AI APIs (Phi Silica) on Copilot+ PCs are planned.
 
