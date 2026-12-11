@@ -18,7 +18,7 @@ repot ensamt. Adressen är **kvick.56k.guru**.
 
 ## Steg 2 – när Android-appen finns (Fas 2 i kvick/ROADMAP.md)
 
-- **Download**-sida med GitHub Releases, Obtainium och IzzyOnDroid, och senare Play och F-Droid
+- **Download**-sida med GitHub Releases och Obtainium, och senare Play och F-Droid
 - **Guide**-sidor: sätta Kvick som assistent (Pixel, Samsung med flera), snabbinställningsruta, widget
 - **Privacy**-sida, som Play kräver
 - Releasenoteringar som daterade sidor (`2027-01-15_v0-1.md`) med `[[feeds]]` (Atom/RSS)
@@ -40,7 +40,7 @@ repot ensamt. Adressen är **kvick.56k.guru**.
 - [x] En jämförelsesida (`/alternatives/`: sökstartare, Gemini/Assistant, Tasker, webbläsargenvägar), saklig.
 - [x] FAQPage och utökad SoftwareApplication (JSON-LD) på startsidan; titel och beskrivning riktade mot "Raycast/Alfred for Android", "quick launcher".
 - En kort demo-film (20 s, `gh croner py` med en gest) på startsidan och i Play-listningen.
-- Lansering: Show HN, r/androidapps, r/fossdroid, Mastodon. Skicka in till IzzyOnDroid och F-Droid, och be om
+- Lansering: Show HN, r/androidapps, r/fossdroid, Mastodon. Skicka in till F-Droid, och be om
   omnämnande i XDA och Android Police.
 - Search Console: verifiera domänen och skicka in `sitemap.xml`.
 
