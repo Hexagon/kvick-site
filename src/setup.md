@@ -41,7 +41,8 @@ This replaces Google Gemini or Assistant as what the gesture opens. You can swit
 ## 2. A search bar on the home screen
 
 In Kvick's settings, tap *Add the search bar to the home screen*, or long-press the home screen, choose **Widgets**
-and drag *Kvick search bar* in. A tap opens Kvick with the keyboard up. To make it *the* search bar, remove the
+and drag *Kvick search bar* in. A tap opens Kvick with the keyboard up. The bar shows a greyed command, like the
+placeholder in the input box, and picks another after you have used Kvick. To make it *the* search bar, remove the
 phone's own (long-press it → Remove) if your home screen allows; Pixel's Google bar cannot be removed, so put
 Kvick's just above the dock instead.
 

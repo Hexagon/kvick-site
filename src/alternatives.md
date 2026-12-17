@@ -12,7 +12,7 @@ search or a command opens. Android has had good search launchers and voice assis
 an attempt at it: a fast command launcher you open with one gesture, that works next to the launcher you already
 have.
 
-Here is how it compares, fairly. Kvick is in beta and does less than some of these in other areas.
+Here is how it compares, fairly. Kvick is young and does less than some of these in other areas.
 
 ## At a glance
 
