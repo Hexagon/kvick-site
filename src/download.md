@@ -7,7 +7,8 @@ nav_order: 1
 # Get Kvick
 
 > [!NOTE]
-> Kvick is in **beta**. Right now you install it from GitHub. Play and F-Droid come later.
+> Kvick for Android is a **stable** release (0.1.0 and later) and you install it from GitHub. Google Play comes after a
+> closed test, F-Droid later. Windows is a preview.
 
 ## Install the APK from GitHub
 
@@ -43,13 +44,14 @@ With the Android SDK: `apksigner verify --print-certs kvick-<version>.apk`. In
 (open on the phone, with Obtainium installed), or by hand:
 
 1. Install Obtainium, tap **Add app** and paste `https://github.com/Hexagon/kvick`.
-2. For the betas too, turn on **Include prereleases**. Releases from 0.1.0 are regular releases.
+2. Leave **Include prereleases** off: releases from 0.1.0 are regular releases. Turn it on only to get test builds
+   as well.
 3. To get the foss build, set the APK filter to `foss`. Otherwise leave it empty, and pick the file without `foss`
    when asked.
 
 ## Windows (preview)
 
-From **0.1.0-beta.6**, each release also has Kvick for Windows: the same commands, packs and `rules.toml`, in the
+Each release also has Kvick for Windows: the same commands, packs and `rules.toml`, in the
 tray, opened with a keyboard shortcut from anywhere.
 
 1. Open the [latest release](https://github.com/Hexagon/kvick/releases) and download one file:

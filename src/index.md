@@ -17,7 +17,8 @@ the keyboard. It learns your shorthand, and the commands are rules you own.</p>
 <p class="links"><a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
 
 > [!NOTE]
-> Kvick is in beta. [Get Kvick](/download/): the APK is on GitHub, free.
+> Kvick for Android is stable, and free. [Get Kvick](/download/): the APK is on GitHub, with Obtainium for updates.
+> Google Play comes after a closed test.
 
 Swipe up from a bottom corner, type a few characters, press enter. Done before your home screen would have loaded:
 
@@ -79,6 +80,7 @@ Kvick is never more than a gesture away. Pick one or several; [Setup](/setup/) s
 | `sms 0701234567 on my way`, `call 0701234567` | write a text, call a number |
 | `c plan my week`, `cc fix the failing test` | a new Claude chat or Claude Code session, with your text filled in |
 | `map ica maxi`, `w typesetting`, `yt kotlin compose` | search maps, Wikipedia, YouTube |
+| `r rust`, `r u/name`, `r kotlin compose` | open a subreddit or a user on Reddit, or search it |
 | `jsr`, `x`, `yt`, `gh` | a trigger alone opens the site |
 | `sp daft punk`, `imdb dune` | search Spotify, IMDb |
 | `ig natgeo`, `x @nasa` | open a profile, in the Instagram or X app if you have it |
