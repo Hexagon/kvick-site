@@ -62,7 +62,7 @@ Kvick is never more than a gesture away. Pick one or several; [Setup](/setup/) s
   before: after `gh hexagon croner` once, `gh h c` or `g h c` is enough.
 - **Rules you own.** Every command is a rule in a plain `rules.toml` you can read, edit and keep in git. Add your
   own triggers; on your phone, yours win. [Rules](/rules/)
-- **Private by design.** No account, no analytics, no ads. Everything Kvick learns stays on the phone.
+- **Private by design.** No account, no ads, no analytics of its own. Everything Kvick learns stays on the phone.
   [Privacy](/privacy/)
 - **On your PC too.** The Windows preview sits in the tray and opens with Ctrl+Alt+K, with the same commands and the
   same `rules.toml`. [Get Kvick](/download/#windows-preview)

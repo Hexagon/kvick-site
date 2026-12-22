@@ -1,7 +1,7 @@
 ---
-title: "Edge AI in Kvick: optional, on the phone, nothing sent"
+title: "Edge AI in Kvick: optional and on the phone"
 nav_title: "Edge AI"
-description: "Kvick works without AI. On phones with Gemini Nano, an optional on-device model settles close calls and turns plain words into commands. Nothing is sent."
+description: "Kvick works without AI. On phones with Gemini Nano, an optional on-device model settles close calls and turns plain words into commands. Your words stay there."
 nav_order: 5
 ---
 
@@ -15,7 +15,7 @@ it answers in a moment, and there is no account and no usage limit.
 | | Edge AI in Kvick | A cloud assistant |
 | - | ---------------- | ----------------- |
 | Where it runs | On the phone | On someone else's servers |
-| What is sent | Nothing | Everything you type |
+| What is sent of what you type | Nothing | Everything you type |
 | Offline | Works | Does not |
 | Account, quota | None | Usually both |
 | What it may do | Pick among Kvick's own results, or propose a command, shortcut or rule that Kvick checks and you confirm | Whatever it answers |
@@ -81,7 +81,7 @@ only runs after enter, or when you ask for a rule.
 
 | Build | Model |
 | ----- | ----- |
-| Google Play and GitHub | Gemini Nano through Google's ML Kit, on phones that have it (for example Pixel 9 and later, recent Galaxy phones). It runs on the phone; your commands are not sent anywhere. ML Kit may send Google anonymous metrics about its own use. |
+| Google Play and GitHub | Gemini Nano through Google's ML Kit, on phones that have it (for example Pixel 9 and later, recent Galaxy phones). It runs on the phone; your commands are not sent anywhere. ML Kit may send Google diagnostics about its own use ([Privacy](/privacy/)). |
 | F-Droid | No model yet; a small open model you download yourself is planned. |
 
 The [Windows preview](/download/) has no model yet; Windows AI APIs (Phi Silica) on Copilot+ PCs are planned.
