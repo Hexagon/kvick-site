@@ -44,6 +44,6 @@ there, and a copy in your phone's backup follows the backup's own settings. What
 under their privacy policies ([GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement),
 [Google](https://policies.google.com/privacy)).
 
-**Contact.** Questions about privacy: [open an issue](https://github.com/Hexagon/kvick/issues).
+**Contact.** Questions about privacy: Hexagon, [hexagon@56k.guru](mailto:hexagon@56k.guru), or [open an issue](https://github.com/Hexagon/kvick/issues).
 
 Last changed 2026-12-22 (what ML Kit sends, keeping and deleting).
