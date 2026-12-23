@@ -1,6 +1,6 @@
 ---
 title: "Get Kvick"
-description: "Install Kvick: the signed APK for Android from GitHub Releases, with Obtainium for updates, and the Windows preview as an MSI or a portable zip."
+description: "Install Kvick: the signed APK for Android from GitHub Releases, with Obtainium for updates, and the Windows preview with winget, an MSI or a portable zip."
 nav_order: 1
 ---
 
@@ -63,7 +63,25 @@ With the Android SDK: `apksigner verify --print-certs kvick-<version>.apk`. In
 ## Windows (preview)
 
 Each release also has Kvick for Windows: the same commands, packs and `rules.toml`, in the
-tray, opened with a keyboard shortcut from anywhere.
+tray, opened with a keyboard shortcut from anywhere. Windows 10 or 11, 64-bit. It includes its own Java runtime;
+nothing else to install.
+
+### Install with winget
+
+In a terminal (PowerShell or Command Prompt):
+
+```powershell
+winget install Hexagon.Kvick
+```
+
+Then start **Kvick** from the Start menu. It opens its settings and stays in the tray. Press **Ctrl+Alt+K** anywhere to
+open the input box. [Setup on Windows](/setup/#windows)
+
+To update, run `winget upgrade Hexagon.Kvick`. A new version can reach winget a little later than GitHub, because
+each one is reviewed first. [winget](https://learn.microsoft.com/windows/package-manager/winget/) is included in
+Windows 11 and current versions of Windows 10.
+
+### Install from GitHub
 
 1. Open the [latest release](https://github.com/Hexagon/kvick/releases) and download one file:
    - **`kvick-<version>-windows.msi`**: installs for your user only, without admin rights, with a Start menu entry.
@@ -72,8 +90,7 @@ tray, opened with a keyboard shortcut from anywhere.
    Run anyway**. It asks once.
 3. Kvick starts in the tray and opens its settings. Press **Ctrl+Alt+K** anywhere to open the input box.
 
-Windows 10 or 11, 64-bit. The download includes its own Java runtime; nothing else to install. To update, install the
-new MSI over the old one, or replace the folder. [Setup on Windows](/setup/#windows)
+To update, install the new MSI over the old one, or replace the folder.
 
 ## Coming later
 
@@ -81,7 +98,7 @@ new MSI over the old one, or replace the folder. [Setup on Windows](/setup/#wind
 | ----- | ------ |
 | [Google Play](https://play.google.com/store/apps/details?id=guru.k56.kvick) | In closed testing, for testers only. Want to join? Email [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Kvick%20tester). |
 | F-Droid | Later. Built by F-Droid from the source code. |
-| winget, code-signed Windows build | After the Windows preview has been tested. |
+| Code-signed Windows build | After the Windows preview has been tested. |
 
 Watch [Hexagon/kvick](https://github.com/Hexagon/kvick) on GitHub (Watch → Custom → Releases) to hear about new
 versions.
