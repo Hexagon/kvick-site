@@ -40,16 +40,15 @@ Sajten är på engelska. Planen i kvick är på svenska.
   att det är en plan.
 - Bygg med `ombryt build --strict` och titta på resultatet (`ombryt serve`), både brett och smalt, ljust och mörkt,
   innan du säger att något är klart.
-- Egen CSS och JS läggs i `src/assets/kvick.css` (och `kvick.js` om det behövs) och laddas från
-  `src/_includes/head.html`. Övriga ändringar av temat gör du genom att lägga en fil med samma namn i
-  projektet, som i croner-site.
+- Egen CSS läggs i `src/theme/custom.css`, som temat laddar efter sin egen stilmall. Egen JS läggs i `src/assets/` och
+  laddas från `src/_includes/head.html`. Behöver temats mallar ändras, byt bara det block det gäller med en egen
+  `base.html` eller `page.html` som börjar med `{% extends "theme/base.html" %}`
+  ([blocken](https://ombryt.56k.guru/guide/docs-sites/#blocks)).
 - **SEO:** varje sida har `title` och en `description` (120–160 tecken, med det någon skulle söka på). Startsidan
-  har `home_title`. FAQ-svaren på startsidan finns också som FAQPage i `head.html`: ändra båda. Delningsbilden är `src/assets/kvick-og.png`, och JSON-LD (SoftwareApplication) finns i
+  har `seo_title`, som är hela dess `<title>` och delningstitel. FAQ-svaren på startsidan finns också som FAQPage i `head.html`: ändra båda. Delningsbilden är `src/assets/kvick-og.png`, och JSON-LD (SoftwareApplication) finns i
   `head.html`. Skriv sakligt och konkret, utan överdrifter.
 - Sajten har ingen kopia av temats mallar eller CSS: `page.html`, `base.html` och `docs.css` kommer från den ombryt som
-  bygger, så en ny version slår igenom av sig själv. Lägg inte in kopior. `src/_includes/home.html` (bara startsidan)
-  använder temats mallar och byter `<title>` till `home_title`. Ändrar temat sin `<title>` slutar bytet gälla, så
-  kontrollera startsidans titel när ombryt uppdateras. Ta bort filen om ombryt får stöd för det.
+  bygger, så en ny version slår igenom av sig själv. Lägg inte in kopior.
 - Saknas något i ombryt, föreslå det uppströms i Hexagon/ombryt i stället för att bygga runt det här.
 - Besöksstatistik: WebPulse Analytics (skriptet i `head.html`), tillagt på användarens begäran. Ingen annan
   spårning eller analys från tredje part utan att fråga först. Håll `src/privacy.md` i takt.
