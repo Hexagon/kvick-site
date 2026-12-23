@@ -25,9 +25,9 @@ repot ensamt. Adressen är **kvick.56k.guru**.
 
 ## Steg 3 – regelgalleri och playground
 
-- **Regelgalleri:** en sida per paket i kvick-rules med taggsidor. Sidorna genereras av ett skript
-  (`scripts/rules.sh`, TOML → Markdown) och committas, så att bygget fortfarande bara läser det här repot. Det
-  motsvarar `scripts/upstream.sh` i croner-site.
+- [x] **Regelgalleri:** en sida per paket i kvick-rules (`/rules/packs/<paket>/`), med översikt på
+  `/rules/defaults/`. Genereras av `scripts/gen-rules.py` före varje bygge.
+- **Taggsidor** i galleriet, när flera paket delar taggar (idag har nästan varje paket bara sin egen).
 - **Playground (`/try`):** `core` från kvick byggd till JS/Wasm och committad i `src/play/` vid varje
   kvick-release, med redigerbar `rules.toml`, ett inmatningsfält och träfflista. Samma motor som appen.
 - QR-kod "Skicka till telefonen" med `kvick://import?rules=…`
@@ -36,7 +36,7 @@ repot ensamt. Adressen är **kvick.56k.guru**.
 
 - Sökord sajten ska ranka på: "command launcher Android", "Alfred for Android", "Raycast for Android", "open GitHub
   repo Android shortcut", "Android assistant alternative", "F-Droid launcher".
-- En sida per regelpaket när galleriet finns ("Kvick for GitHub", "Kvick for npm"), som kan hittas i sök.
+- [x] En sida per regelpaket ("GitHub commands"), som kan hittas i sök.
 - [x] En jämförelsesida (`/alternatives/`: sökstartare, Gemini/Assistant, Tasker, webbläsargenvägar), saklig.
 - [x] FAQPage och utökad SoftwareApplication (JSON-LD) på startsidan; titel och beskrivning riktade mot "Raycast/Alfred for Android", "quick launcher".
 - En kort demo-film (20 s, `gh croner py` med en gest) på startsidan och i Play-listningen.

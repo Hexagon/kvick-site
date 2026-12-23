@@ -114,6 +114,6 @@ or one you use: it only adds new ones, after you have seen them.
 
 ## Rule packs
 
-Packs are sets of rules for a purpose, in [kvick-rules](https://github.com/Hexagon/kvick-rules): **github**,
-**ai**, **dev-docs**, **everyday**, **media**, **phone** and **social** so far. Every rule there has examples, and every example is tested against Kvick's engine
-on each change. New packs are pull requests to that repository.
+Packs are sets of rules for a purpose, in [kvick-rules](https://github.com/Hexagon/kvick-rules). [Default rules](/rules/defaults/)
+shows them all, with a page for each. Every rule has examples, and every example is tested against Kvick's engine on
+each change. New packs are pull requests to that repository.

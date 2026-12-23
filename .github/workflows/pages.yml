@@ -1,7 +1,7 @@
 name: Build and deploy to GitHub Pages
 
-# The site is built with ombryt (https://ombryt.56k.guru). src/rules/defaults.md is generated from Hexagon/kvick-rules
-# before each build, and the site is rebuilt daily, so the rules page follows kvick-rules on its own.
+# The site is built with ombryt (https://ombryt.56k.guru). src/rules/defaults.md and src/rules/packs/ are generated
+# from Hexagon/kvick-rules before each build, and the site is rebuilt daily, so they follow kvick-rules on their own.
 # Pull requests and other branches only build; pushes to main (and the daily run) also deploy.
 on:
   push:
@@ -45,7 +45,7 @@ jobs:
           repository: Hexagon/kvick-rules
           path: _rules
 
-      - name: Generate the rules page
+      - name: Generate the rule pages
         run: python3 scripts/gen-rules.py _rules
 
       - name: Install ombryt

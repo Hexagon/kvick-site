@@ -26,7 +26,8 @@ the website.
 
 - The site describes the app as it is. Check a claim against [kvick](https://github.com/Hexagon/kvick) first, and
   say what is a plan when it is one.
-- `src/rules/defaults.md` is generated from kvick-rules by `scripts/gen-rules.py`. Do not edit it; change the pack.
+- `src/rules/defaults.md` and `src/rules/packs/` are generated from kvick-rules by `scripts/gen-rules.py`. Do not edit
+  them; change the pack.
 - Every page has a `title` and a `description` of 120–160 characters.
 - English, plain and concrete, without superlatives.
 - No tracking or third-party scripts beyond what [privacy](https://kvick.56k.guru/privacy/) lists.

@@ -16,12 +16,13 @@
 .get-help { font-size: 0.95rem; }
 @media (max-width: 30rem) { .get-main { flex: 1 1 100%; } }
 
-/* Ways to open Kvick, as cards linking to Setup. */
-.ways { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 0.7rem; margin: 1.2rem 0; }
-.ways a { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.8rem 1rem; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; color: var(--fg); }
-.ways a:hover { border-color: var(--accent); }
-.ways b { color: var(--accent); }
-.ways span { color: var(--muted); font-size: 0.92rem; line-height: 1.4; }
+/* Cards: ways to open Kvick (linking to Setup), and the rule packs. */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 0.7rem; margin: 1.2rem 0; }
+.cards a { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.8rem 1rem; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; color: var(--fg); }
+.cards a:hover { border-color: var(--accent); }
+.cards b { color: var(--accent); }
+.cards span { color: var(--muted); font-size: 0.92rem; line-height: 1.4; }
+.cards code { white-space: nowrap; }
 
 /* A command typed into Kvick and where it goes. */
 .demo { font-family: var(--mono); background: var(--code-bg); border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem 1.1rem; margin: 1.2rem 0; }

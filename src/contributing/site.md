@@ -26,8 +26,8 @@ Look at a change both wide and narrow, in light and dark mode, before you open t
 
 - The site describes the app as it is. Check a claim against [kvick](https://github.com/Hexagon/kvick) before
   writing it, and say what is a plan when it is one.
-- `src/rules/defaults.md` is generated from kvick-rules by `scripts/gen-rules.py`. Do not edit it; change the
-  pack instead.
+- `src/rules/defaults.md` and `src/rules/packs/` are generated from kvick-rules by `scripts/gen-rules.py`. Do not edit
+  them; change the pack instead.
 - Every page has a `title` and a `description` of 120–160 characters that says what someone would search for.
 - Write plainly and concretely, in English, without superlatives.
 - No tracking or third-party scripts beyond what [Privacy](/privacy/) lists.
