@@ -14,7 +14,9 @@ metas:
 launcher for Android, like Alfred or Raycast for your phone: open apps, settings, alarms, timers and websites from
 the keyboard. It learns your shorthand, and the commands are rules you own.</p>
 
-<p class="get"><a class="get-main" href="https://github.com/Hexagon/kvick/releases" data-release><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.64.64 0 0 0-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67a.64.64 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg><span><b>Download for Android</b><small>APK, Android 10+</small></span></a> <a class="get-main" href="https://github.com/Hexagon/kvick/releases" data-release><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h9.5v9.5H2zM12.5 2H22v9.5h-9.5zM2 12.5h9.5V22H2zM12.5 12.5H22V22h-9.5z"/></svg><span><b>Download for Windows</b><small>MSI or zip, preview</small></span></a> <a class="get-help" href="/download/">How to install</a></p>
+<p class="get"><a class="get-main" href="https://github.com/Hexagon/kvick/releases" data-release><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.64.64 0 0 0-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67a.64.64 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg><span><b>Download for Android</b><small>APK, Android 10+</small></span></a> <a class="get-main" href="https://github.com/Hexagon/kvick/releases" data-release><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h9.5v9.5H2zM12.5 2H22v9.5h-9.5zM2 12.5h9.5V22H2zM12.5 12.5H22V22h-9.5z"/></svg><span><b>Download for Windows</b><small>MSI or zip, preview</small></span></a> <a class="get-main" href="https://play.google.com/store/apps/details?id=guru.k56.kvick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19l15-9.5z"/></svg><span><b>Google Play</b><small>Closed test, testers only</small></span></a> <a class="get-help" href="/download/">How to install</a></p>
+
+<p class="get-note">The Google Play link only works for testers. To join the test group, email <a href="mailto:hexagon@56k.guru?subject=Kvick%20tester">hexagon@56k.guru</a> first.</p>
 
 <p class="links"><a href="/how-it-works/">How it works</a> <a href="/rules/">Rules</a> <a href="https://github.com/Hexagon/kvick">GitHub</a></p>
 
@@ -26,7 +28,8 @@ the keyboard. It learns your shorthand, and the commands are rules you own.</p>
 > **Android testers wanted.** Kvick is in a closed test on Google Play, and we need testers for at least 14 days.
 > Email the Google account you use in Google Play, and your country, to
 > [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Kvick%20tester) to be included.
-> Everyone else can install Kvick from GitHub.
+> When you have been added, install Kvick from [Google Play](https://play.google.com/store/apps/details?id=guru.k56.kvick). The link only works for testers;
+> everyone else can install Kvick from GitHub.
 
 Swipe up from a bottom corner, type a few characters, press enter. Done before your home screen would have loaded:
 

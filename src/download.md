@@ -14,7 +14,12 @@ nav_order: 1
 > **Android testers wanted.** Kvick is in a closed test on Google Play, and we need testers for at least 14 days.
 > Email the Google account you use in Google Play, and your country, to
 > [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Kvick%20tester) to be included.
-> Everyone else can install Kvick from GitHub.
+> When you have been added, install Kvick from [Google Play](https://play.google.com/store/apps/details?id=guru.k56.kvick). The link only works for testers;
+> everyone else can install Kvick from GitHub.
+
+<p class="get"><a class="get-main" href="https://play.google.com/store/apps/details?id=guru.k56.kvick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19l15-9.5z"/></svg><span><b>Google Play</b><small>Closed test, testers only</small></span></a></p>
+
+<p class="get-note">The Google Play link only works for testers. To join the test group, email <a href="mailto:hexagon@56k.guru?subject=Kvick%20tester">hexagon@56k.guru</a> first.</p>
 
 ## Install the APK from GitHub
 
@@ -74,7 +79,7 @@ new MSI over the old one, or replace the folder. [Setup on Windows](/setup/#wind
 
 | Where | Status |
 | ----- | ------ |
-| Google Play | In closed testing. Want to join? Email [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Kvick%20tester). |
+| [Google Play](https://play.google.com/store/apps/details?id=guru.k56.kvick) | In closed testing, for testers only. Want to join? Email [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Kvick%20tester). |
 | F-Droid | Later. Built by F-Droid from the source code. |
 | winget, code-signed Windows build | After the Windows preview has been tested. |
 
