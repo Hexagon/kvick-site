@@ -38,6 +38,6 @@ blockquote > :last-child { margin-bottom: 0; }
 .demo span::before { content: "→ "; color: var(--accent); }
 @media (max-width: 30rem) { .demo div { grid-template-columns: 1fr; gap: 0; } .demo span { padding-left: 2ch; } }
 
-/* The docs theme only styles [!NOTE] */
+/* The docs theme has no styles for alerts: this one and [!NOTE] above are ours. */
 .markdown-alert-important { border-left-color: var(--accent); }
 .markdown-alert-important::before { display: block; font-weight: 600; margin-bottom: 0.2rem; content: "Important"; color: var(--accent); }

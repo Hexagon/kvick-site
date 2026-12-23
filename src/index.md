@@ -1,6 +1,7 @@
 ---
 title: "Kvick"
 nav_title: "Overview"
+layout: home.html
 home_title: "Kvick – fast command launcher for Android and Windows, like Raycast or Alfred"
 description: "Free, open source quick launcher for Android and Windows: open apps, settings, alarms and sites in a few keystrokes. Like Raycast or Alfred, and it learns."
 nav_order: 0

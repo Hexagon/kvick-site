@@ -1,0 +1,7 @@
+{#- The front page: the docs theme's own page.html and base.html, with home_title (index.md) as <title>. The theme
+    has only the site's name there. Drop this file when the theme has a field for it. -#}
+{%- set content %}{% include "page.html" %}{% endset -%}
+{%- set html %}{% include "base.html" %}{% endset -%}
+{%- set from %}<title>{{ site.title }}</title>{% endset -%}
+{%- set to %}<title>{{ home_title }}</title>{% endset -%}
+{{ html | replace(from, to) }}
