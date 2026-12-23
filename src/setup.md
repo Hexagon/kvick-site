@@ -69,7 +69,7 @@ to set one up. Each row opens a page:
 | ---- | ----------------- |
 | **Opening Kvick** | Pick one way in (see above): a button to the assistant settings, *Add the search bar to the home screen*, *Add the Quick Settings tile*, and *Try it*. |
 | **Rule packs** | Every pack of default commands, with a page each: its settings, its commands, and a switch to turn it off. GitHub's user name and index are under *github*, the Wikipedia language under *everyday*. |
-| **Your rules** | Your shortcuts and commands as lists, with *+ Add* on each heading (and search, once you have more than six). Tap one to change or delete it in a form. A command's form has the trigger, what it does (a link, a timer, an alarm or a settings page), the words after it, the link and commands to try it with: each shows its result as you type, and *Save* works only when they match. Paste the link of a search on the site and write the same search to try: one tap puts `{q}` in place of its words. *Default commands* lists the packs' triggers; *Take over* copies one to your rules so you can change it. *Advanced* is the `rules.toml` itself, for defaults such as `wikipedia_lang = "sv"` and anything the forms do not cover. The forms keep the file's comments and order. |
+| **Your rules** | Your shortcuts and commands as lists, with *+ Add* on each heading (and search, once you have more than six). Tap one to change or delete it in a form. A command's form has the trigger, what it does (a link, a timer, an alarm or a settings page), the words after it, the link and commands to try it with: each shows its result as you type, and *Save* works only when they match. Paste the link of a search on the site and write the same search to try: one tap puts `{q}` in place of its words. *Default commands* lists the packs' triggers; *Take over* copies one to your rules so you can change it. *Advanced* is the `rules.toml` itself, for defaults such as `wikipedia_lang = "sv"` and anything the forms do not cover. The forms keep the file's comments and order. *Import and export* [moves your rules](#move-your-rules) between devices. |
 | **On-device model** | Whether the phone has Gemini Nano and why not, *Download the model* with its progress, and *Use the on-device model* to turn it off. See [Edge AI](/on-device-ai/). |
 | **Privacy** | *Clear history* forgets what Kvick has learned (your rules stay). |
 | **About** | The version, what's new, and where to report a problem. |
@@ -82,6 +82,18 @@ Things you can also do from the input box, without opening the settings:
 - `add juicessh as j` adds a shortcut to your rules ([shortcuts](/rules/#shortcuts-from-the-input-box)).
 - *Make a rule for "…"*, when nothing matches, writes a rule with the on-device model, or opens your rules with a
   draft to fill in.
+
+## Move your rules
+
+Under *Your rules → Import and export*, on Android and on Windows (in the versions after 0.1.4):
+
+- **Save to a file**, or **Share** (**Copy** on Windows), gives you your `rules.toml`: shortcuts, commands and
+  defaults. The packs' settings, such as your GitHub user name, and the history are not in it.
+- **Import a file**, or **Paste**, takes a `rules.toml` or a pack file from
+  [kvick-rules](https://github.com/Hexagon/kvick-rules). Kvick first lists what is in it, with every link, and says what
+  would replace a default command or something of yours. Pick what to add; what replaces your own is not picked for you.
+
+On a new phone, where you have no rules yet, importing everything gives you the same file back, comments included.
 
 ## GitHub
 
