@@ -11,10 +11,10 @@ nav_order: 1
 > closed test, F-Droid later. Windows is a preview.
 
 > [!IMPORTANT]
-> **Android testers wanted.** Kvick is preparing a closed test on Google Play, and we need testers for at least 14 days.
+> **Android testers wanted.** Kvick is in a closed test on Google Play, and we need testers for at least 14 days.
 > Email the Google account you use in Google Play, and your country, to
 > [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Kvick%20tester) to be included.
-> The test has not opened yet. Until it does, install Kvick from GitHub.
+> Everyone else can install Kvick from GitHub.
 
 ## Install the APK from GitHub
 
@@ -74,7 +74,7 @@ new MSI over the old one, or replace the folder. [Setup on Windows](/setup/#wind
 
 | Where | Status |
 | ----- | ------ |
-| Google Play | After a closed test. Want to test it? Email [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Kvick%20tester). |
+| Google Play | In closed testing. Want to join? Email [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Kvick%20tester). |
 | F-Droid | Later. Built by F-Droid from the source code. |
 | winget, code-signed Windows build | After the Windows preview has been tested. |
 
