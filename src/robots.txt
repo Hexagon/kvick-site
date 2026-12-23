@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://kvick.56k.guru/sitemap.xml

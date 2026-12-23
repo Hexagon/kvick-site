@@ -46,14 +46,10 @@ repot ensamt. Adressen är **kvick.56k.guru**.
 
 ## Sånt som kan föreslås uppströms i ombryt
 
-- `home_title` (en egen `<title>` för startsidan) i docs-temat, så att `base.html`-kopian kan tas bort
-- JSON-LD (står redan i ombryts ROADMAP för 0.3.0)
+- `home_title` (en egen `<title>` för startsidan) i docs-temat, så att `src/_includes/home.html` kan tas bort
 - En startsidelayout (hero) i docs-temat
 - Notis-/varningsstil för `> [!NOTE]` i temat. Både croner-site och kvick-site har egen CSS för det.
-- `llms.txt` (redan i ombryts ROADMAP för 0.3.0)
 
 ## Att tänka på
 
-- ombryt 0.1.x klarar inte sajter under en sökväg (`hexagon.github.io/kvick-site`). Den egna domänen i roten
-  undviker problemet.
-- Pinna ombryt-versionen (`version: 0.1.2`) om ett bygge inte får ändras av en ny 0.x-version.
+- Pinna ombryt-versionen (`version: 0.2.2`) om ett bygge inte får ändras av en ny 0.x-version.

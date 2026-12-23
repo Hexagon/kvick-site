@@ -46,9 +46,10 @@ Sajten är på engelska. Planen i kvick är på svenska.
 - **SEO:** varje sida har `title` och en `description` (120–160 tecken, med det någon skulle söka på). Startsidan
   har `home_title`. FAQ-svaren på startsidan finns också som FAQPage i `head.html`: ändra båda. Delningsbilden är `src/assets/kvick-og.png`, och JSON-LD (SoftwareApplication) finns i
   `head.html`. Skriv sakligt och konkret, utan överdrifter.
-- `src/_includes/base.html` är en kopia av ombryts docs-tema (v0.1.2) med en enda ändring, `home_title` i `<title>`.
-  När ombryt uppdateras: kopiera temats fil på nytt och gör om ändringen, eller ta bort filen om ombryt får stöd
-  för det.
+- Sajten har ingen kopia av temats mallar eller CSS: `page.html`, `base.html` och `docs.css` kommer från den ombryt som
+  bygger, så en ny version slår igenom av sig själv. Lägg inte in kopior. `src/_includes/home.html` (bara startsidan)
+  använder temats mallar och byter `<title>` till `home_title`. Ändrar temat sin `<title>` slutar bytet gälla, så
+  kontrollera startsidans titel när ombryt uppdateras. Ta bort filen om ombryt får stöd för det.
 - Saknas något i ombryt, föreslå det uppströms i Hexagon/ombryt i stället för att bygga runt det här.
 - Besöksstatistik: WebPulse Analytics (skriptet i `head.html`), tillagt på användarens begäran. Ingen annan
   spårning eller analys från tredje part utan att fråga först. Håll `src/privacy.md` i takt.
