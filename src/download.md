@@ -10,6 +10,12 @@ nav_order: 1
 > Kvick for Android is a **stable** release (0.1.0 and later) and you install it from GitHub. Google Play comes after a
 > closed test, F-Droid later. Windows is a preview.
 
+> [!IMPORTANT]
+> **Android testers wanted.** Kvick is preparing a closed test on Google Play, and we need testers for at least 14 days.
+> Email the Google account you use in Google Play, and your country, to
+> [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Kvick%20tester) to be included.
+> The test has not opened yet. Until it does, install Kvick from GitHub.
+
 ## Install the APK from GitHub
 
 1. On the phone, open the [latest release](https://github.com/Hexagon/kvick/releases) and expand **Assets**.
@@ -68,7 +74,7 @@ new MSI over the old one, or replace the folder. [Setup on Windows](/setup/#wind
 
 | Where | Status |
 | ----- | ------ |
-| Google Play | After a closed test. Want to test it? Open an issue on [GitHub](https://github.com/Hexagon/kvick/issues). |
+| Google Play | After a closed test. Want to test it? Email [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Kvick%20tester). |
 | F-Droid | Later. Built by F-Droid from the source code. |
 | winget, code-signed Windows build | After the Windows preview has been tested. |
 
