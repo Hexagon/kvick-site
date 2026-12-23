@@ -20,9 +20,6 @@ turn that off.
 **On Windows,** the same data is in your user folder, `%APPDATA%\Kvick`, and stays on the PC. Uninstalling
 Kvick leaves that folder, so your rules survive a reinstall; delete it to remove everything.
 
-**Exporting your rules.** *Save to a file* and *Share* under *Your rules* send your rules where you choose, and only when
-you do it. The history and the packs' settings are never included.
-
 **Your apps.** To open apps by name (`juice` → JuiceSSH) and to add shortcuts to them, Kvick reads the list of apps
 that have a launcher icon (on Windows: the apps in the Start menu). Nothing else about your apps is read, and the list never leaves the phone; with the
 on-device model, the app names may be part of the model's prompt, on the phone.
@@ -49,4 +46,4 @@ under their privacy policies ([GitHub](https://docs.github.com/en/site-policy/pr
 
 **Contact.** Questions about privacy: Hexagon, [hexagon@56k.guru](mailto:hexagon@56k.guru), or [open an issue](https://github.com/Hexagon/kvick/issues).
 
-Last changed 2026-12-23 (exporting your rules).
+Last changed 2026-12-22 (what ML Kit sends, keeping and deleting).
