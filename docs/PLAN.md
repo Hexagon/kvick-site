@@ -6,12 +6,12 @@ repot ensamt. Adressen är **kvick.56k.guru**.
 
 ## Steg 1 – nu: kvick.56k.guru med planen (klar i första versionen)
 
-- [x] `ombryt.toml`, `src/_data.yaml`, `head.html`, `footer.html`, `assets/kvick.css`, favicon, 404, robots.txt
+- [x] `ombryt.toml`, `src/_data.yaml`, `head.html`, `footer.html`, `theme/custom.css`, favicon, 404, robots.txt
 - [x] Sidor: Overview, How it works, Rules, Roadmap
 - [x] `.github/workflows/pages.yml`, samma som i croner-site
 - [x] GitHub Pages och DNS (kvick.56k.guru är live)
 - [x] Delningsbild (`[metas] image`, 1200×630) och `apple-touch-icon`
-- [x] SEO: `description` per sida, `home_title`, JSON-LD, FAQ på startsidan
+- [x] SEO: `description` per sida, `seo_title`, JSON-LD, FAQ på startsidan
 - [x] Sidor: Get Kvick, Setup, On-device AI, Privacy
 - [x] Nedladdningsknappar för Android och Windows överst på startsidan, till senaste releasen (länken sätts i
   `pages.yml`, eftersom betorna är prereleases)
@@ -46,9 +46,7 @@ repot ensamt. Adressen är **kvick.56k.guru**.
 
 ## Sånt som kan föreslås uppströms i ombryt
 
-- `home_title` (en egen `<title>` för startsidan) i docs-temat, så att `src/_includes/home.html` kan tas bort
 - En startsidelayout (hero) i docs-temat
-- Notis-/varningsstil för `> [!NOTE]` i temat. Både croner-site och kvick-site har egen CSS för det.
 
 ## Att tänka på
 
