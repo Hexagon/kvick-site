@@ -3,8 +3,9 @@
 Det här repot är källan till [kvick.56k.guru](https://kvick.56k.guru). Sajten byggs med
 [ombryt](https://ombryt.56k.guru) och dess `docs`-tema, på samma sätt som
 [Hexagon/croner-site](https://github.com/Hexagon/croner-site). Titta där för fler exempel på hur ombryt används.
-Alla sidor är committade i `src/`. Undantaget är `src/rules/defaults.md`, som `scripts/gen-rules.py` genererar från
-kvick-rules före varje bygge och dagligen (se `pages.yml`). Redigera den aldrig för hand.
+Alla sidor är committade i `src/`. `src/rules/defaults.md` och `src/rules/packs/` (regelgalleriet, en sida per paket)
+genereras av `scripts/gen-rules.py` från kvick-rules före varje bygge och dagligen (se `pages.yml`). Redigera dem
+aldrig för hand.
 
 ## Kvick-repona
 
@@ -24,7 +25,7 @@ kvick-rules före varje bygge och dagligen (se `pages.yml`). Redigera den aldrig
 | `src/setup.md` | `kvick/android/app/src/main/res/values/strings.xml` (texterna i inställningarna), manifestet |
 | `src/how-it-works.md` | `kvick/core` (`Kvick.kt`, `Usage.kt`, `Resolver.kt`) |
 | `src/rules/index.md` | `kvick/docs/plan/04-rules.md` (syntaxen) |
-| `src/rules/defaults.md` | Genereras från `kvick-rules` (`python3 scripts/gen-rules.py ../kvick-rules`) |
+| `src/rules/defaults.md`, `src/rules/packs/` | Genereras från `kvick-rules` (`python3 scripts/gen-rules.py ../kvick-rules`) |
 | `src/on-device-ai.md` | `kvick/docs/local-inference.md` (engelsk version av samma sak) |
 | `src/privacy.md` | Vad appen faktiskt gör med nätverk och data. Ändras appen, ändra här och datumet. |
 | `src/alternatives.md` | Jämförelse med andra verktyg. Saklig, bara påståenden som går att kontrollera. |

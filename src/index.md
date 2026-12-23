@@ -52,7 +52,7 @@ it learns your shorthand, so next time it is even fewer.
 
 Kvick is never more than a gesture away. Pick one or several; [Setup](/setup/) shows how.
 
-<div class="ways">
+<div class="cards">
 <a href="/setup/#1-the-assistant-gesture"><b>Assistant gesture</b><span>Swipe up from a bottom corner, or hold the home button. Kvick opens with the keyboard up.</span></a>
 <a href="/setup/#2-a-search-bar-on-the-home-screen"><b>Home screen search bar</b><span>A widget on the home screen. Tap it and type.</span></a>
 <a href="/setup/#3-the-side-key-samsung"><b>Side key (Samsung)</b><span>Double press or hold the side key.</span></a>
