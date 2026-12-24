@@ -93,6 +93,8 @@ Under *Your rules → Import and export*, on Android and on Windows (in the vers
   [kvick-rules](https://github.com/Hexagon/kvick-rules). Kvick first lists what is in it, with every link, and says what
   would replace a default command or something of yours. Pick what to add; what replaces your own is not picked for you.
 
+Links to other apps, such as `spotify:`, are marked and not picked for you. Files and scripts cannot be imported.
+
 On a new phone, where you have no rules yet, importing everything gives you the same file back, comments included.
 
 ## GitHub
