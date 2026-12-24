@@ -45,6 +45,9 @@ open = "https://github.com/{repo}/issues/{n}"
 In `open`, words are joined with `-` (`croner py` → `croner-py`); `{q|join:+}` joins them with `+`, for searches. Words
 are encoded for URLs. `{github_owner}` and other settings can be used as well.
 
+`open` and shortcuts take web links, `geo:`, `tel:`, `sms:`, `mailto:` and other apps' own
+links, such as `spotify:`. Files, scripts and paths are not opened.
+
 `args = "q..."` is short for `pattern = "{q...}"`. A rule with `resolve = "github_repo"` looks its words up in the
 repository index (see [How it works](/how-it-works/#finding-the-right-repository)).
 
